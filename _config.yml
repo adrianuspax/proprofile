@@ -1,5 +1,4 @@
-title: "Adriano Sampaio Paz | Professional Profile"
-
+# title: "Adriano Sampaio Paz | Professional Profile"
 remote_theme: jekyll/minima
 plugins:
   - jekyll-remote-theme
