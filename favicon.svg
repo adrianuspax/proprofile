@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Background rounded badge -->
+  <rect width="64" height="64" rx="14" fill="#1e293b"/>
+  <!-- Document sheet with folded corner -->
+  <path d="M18 10h20l10 10v34a4 4 0 0 1-4 4H18a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4z" fill="#f8fafc"/>
+  <path d="M38 10v10h10z" fill="#cbd5e1"/>
+  <!-- Profile avatar circle -->
+  <circle cx="25" cy="24" r="4.5" fill="#3b82f6"/>
+  <!-- Resume text lines -->
+  <rect x="20" y="34" width="24" height="3.5" rx="1.75" fill="#334155"/>
+  <rect x="20" y="41" width="24" height="3.5" rx="1.75" fill="#64748b"/>
+  <rect x="20" y="48" width="16" height="3.5" rx="1.75" fill="#64748b"/>
+</svg>
