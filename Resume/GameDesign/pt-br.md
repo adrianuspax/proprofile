@@ -76,3 +76,7 @@ Cursos de C#: Formação C# e orientação a objetos; C# parte 3: entendendo her
 Inglês intermediário: leitura técnica e comunicação.
 
 Disponível para processos seletivos. Interesse em trabalho presencial em São Paulo, híbrido ou remoto, com contratação CLT ou PJ.
+
+---
+<br>
+<a href="Adriano_Paz_Currículo_26GDPT.pdf" download style="display: inline-block; padding: 8px 16px; background-color: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">Baixar</a>

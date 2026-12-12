@@ -76,3 +76,7 @@ C# Courses: C# and Object-Oriented Programming Training; C# Part 3: Understandin
 Intermediate English: technical reading and communication.
 
 Available for recruitment processes. Interested in on-site work in São Paulo, hybrid, or remote, under CLT or independent contractor (PJ) arrangements.
+
+---
+<br>
+<a href="Adriano_Paz_Currículo_26GDPT.pdf" download style="display: inline-block; padding: 8px 16px; background-color: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">Baixar</a>
