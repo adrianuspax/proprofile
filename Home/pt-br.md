@@ -1,4 +1,4 @@
-[voltar](/index.md) | [English](/Home/en.md)
+[voltar](../index.md) | [English](en.md)
 
 # Profissional Profile
 
@@ -13,14 +13,14 @@ Aqui você terá acesso aos meus currículos.
 ## Dot Net / C#
 
 Este é o meu perfil profissional como desenvolvedor C#.<br>
-Para acessá-lo clique [aqui](/Resume/CSharp/pt-br.md)
+Para acessá-lo clique [aqui](../Resume/CSharp/pt-br.md)
 
 ## Game Design
 
 Este é o meu perfil profissional como Game Designer.<br>
-Para acessá-lo clique [aqui](/Resume/GameDesign/pt-br.md)
+Para acessá-lo clique [aqui](../Resume/GameDesign/pt-br.md)
 
 ## Tecnologia da Informação
 
 Esse é o meu perfil profissional como Analista de Suporte em TI.<br>
-Para acessá-lo clique [aqui](/Resume/IT/pt-br.md)
+Para acessá-lo clique [aqui](../Resume/IT/pt-br.md)

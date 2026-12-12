@@ -2,6 +2,7 @@ title: "Adriano Sampaio Paz | Professional Profile"
 remote_theme: jekyll/minima
 plugins:
   - jekyll-remote-theme
+  - jekyll-relative-links
 
 minima:
   skin: auto

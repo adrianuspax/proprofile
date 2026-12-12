@@ -1,4 +1,4 @@
-[back](/index.md) | [Português Brasileiro](/Home/pt-br.md)
+[back](../index.md) | [Português Brasileiro](pt-br.md)
 
 # Professional Profile
 
@@ -13,14 +13,14 @@ Here you will have access to my resumes.
 ## Dot Net / C#
 
 This is my professional profile as a C# developer.<br>
-To access it, click [here](/Resume/CSharp/en.md)
+To access it, click [here](../Resume/CSharp/en.md)
 
 ## Game Design
 
 This is my professional profile as a Game Designer.<br>
-To access it, click [here](/Resume/GameDesign/en.md)
+To access it, click [here](../Resume/GameDesign/en.md)
 
 ## Information Technology
 
 This is my professional profile as an IT Support Analyst.<br>
-To access it, click [here](/Resume/IT/en.md)
+To access it, click [here](../Resume/IT/en.md)
