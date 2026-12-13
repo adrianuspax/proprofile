@@ -2,7 +2,7 @@
 
 **Technical Support and Information Technology**
 
-São Paulo, SP | (11) 98153-8207 | contato@adrianopaz.com  
+[São Paulo, SP](https://maps.app.goo.gl/xqgF6997sYKzTwFE8) | [(11) 98153-8207](https://wa.me/5511981538207) | contato@adrianopaz.com  
 LinkedIn: [adrianospaz](https://www.linkedin.com/in/adrianospaz) | GitHub: [adrianuspax](https://github.com/adrianuspax)
 
 ---
@@ -15,10 +15,10 @@ International professional experience in South Korea. Knowledge of C# and Unity 
 
 ## SKILLS
 
-- **Technical support:** Field Services, onsite and remote support, triage, diagnosis, testing, resolution, and ticket escalation.
-- **Systems and infrastructure:** Windows, Linux at user level, TCP/IP networks, end-user computing, enterprise applications, software, hardware, and devices.
-- **Automation and development:** CMD, PowerShell, and Python scripts; C#, Unity, object-oriented programming, application logic, and code quality best practices.
-- **Communication and training:** needs analysis, user communication, professional training, and simulator development to support service delivery.
+- **Technical support:** Field Services, onsite and remote support, triage, diagnosis, testing, resolution, and ticket escalation with in-depth troubleshooting and attention to processes, deadlines, SLAs, and quality indicators.
+- **Environments and infrastructure:** Windows, Linux, TCP/IP networks, Microsoft Exchange, enterprise applications, software, and hardware; Active Directory, ITSM, and Citrix; Implementation, querying, and monitoring of SQL/MySQL servers, APIs, VPN, Zabbix, and Grafana; Servers, cloud computing, and virtual machines with Microsoft Azure, AWS, and Google Cloud; Productivity suites including Microsoft Office 365, OpenOffice, and Google Workspace; IT asset management and inventory control.
+- **Automation and development:** CMD, PowerShell, and Python scripts; C#, code versioning with GitHub, and best practices; Use of Artificial Intelligence, AI agents, and CLI tools.
+- **Communication and training:** needs analysis, strong written and verbal communication with users, instruction, and training for users and support agents.
 
 ## PROFESSIONAL EXPERIENCE
 
@@ -26,35 +26,39 @@ International professional experience in South Korea. Knowledge of C# and Unity 
 **C# / Unity Software Developer — Technical Lead**  
 Nov 2020 – Oct 2026 | South Korea
 
-- Developed VAPOR's interface and logic in Unity/C#, including features, interactions, and navigation flows for a mobile application used by clients.
-- Optimized Unity applications and applied C# programming best practices, with a focus on performance, code organization, and maintainability.
-- Coordinated the Unity team, distributed tasks, reviewed code, and participated in architecture and code-organization decisions.
-- Performed technical planning and monitored deliveries, helping define features, priorities, and software and hardware technologies.
-- Implemented interfaces and user flows, connecting product needs to application logic and interactions.
+- Developed VAPOR's interface and logic in Unity/C#, including features, interactions, and UI/UX for a mobile application used by clients.
+- Optimized Unity applications and applied C# coding best practices and version control, focusing on performance, organization, maintainability, and project scalability.
+- Coordinated the Unity team, distributing tasks, reviewing code, and participating in architecture and code-organization decisions with process documentation and Logbook. Technical planning and monitoring, helping define features and software and hardware technology priorities.
+- Implemented UI/UX, connecting product needs to the app's logic and interactions.
+- Implemented and managed monitoring using tools, systems, and cloud computing: Zabbix, Grafana, Docker, Linux Servers, Microsoft Azure, AWS, Google Cloud, Virtual Machines, and corporate VPN.
+- Implemented and queried SQL/MySQL Server and backend APIs with Django, Flutter, and React.
+- Used AI for documentation, coding, design, UI/UX, and performance optimization: ChatGPT/Codex, Gemini/Antigravity, Claude, and GitHub Copilot.
 
-**Production project:** VAPOR, a physical assessment and exercise-tracking application.  
+**Project:** VAPOR, a physical assessment and tracking application with motion capture  
 [vapor.fit/PT-BR.html](https://vapor.fit/PT-BR.html)
 
 ### TIVIT
 Feb 2012 - Nov 2020 | São Paulo, SP
 
 **Field Services** | Jun 2016 - Nov 2020
-- Provided support to internal and external users, diagnosing, implementing, and testing solutions involving networks, operating systems, enterprise applications, software, and hardware.
+- Provided technical support to internal and external users and clients, including analysis, diagnosis, implementation, and validation of solutions for networks, VPN, operating systems, corporate applications, software, and hardware.
+- Managed and tracked incidents, service requests, and changes, with attention to processes, deadlines, SLAs, and quality indicators.
+- Supported Microsoft 365, Google Workspace, Active Directory, and Exchange. Created and executed CMD and PowerShell scripts to automate tasks.
+- IT asset management and inventory control, including registration, organization, and equipment traceability.
 
 **Technical Support Technician I** | Oct 2014 - Jun 2016
-- Provided first-level end-user computing support, assessed issue complexity, and resolved or routed tickets according to each client's processes.
+- Responsible for first-level technical support, analyzing reported issues, identifying technical complexity, resolving IT environment requests involving end-user computing support, assessing whether needs fall within support scope or routing tickets to the appropriate support group according to each client's established processes.
+- Used tools such as virtual machines, ITSM, Citrix, Active Directory, CMD, and PowerShell.
 
 **Level 2 Technical Callback Analyst** | Feb 2012 - Oct 2014
-- Developed simulators with Adobe tools, published on the intranet to support UOL customer service, and provided training for the team.
-- Supported UOL subscribers with connectivity, devices, and digital services, following tickets and service workflows.
+- Developed simulators published on the intranet to assist employees in delivering customer service to UOL ISP clients.
+- Conducted training and onboarding sessions for support staff.
+- Provided support to UOL ISP subscribers, contacting and assisting them in resolving issues related to offered products such as antivirus, backup software, online courses, webmail, and digital photo printing, as well as configuring Broadband/Dial-up modems, smartphones/tablets, browsers, and email clients.
+- Handled Workflows and Follow-ups.
 
 ### Tellus LA
 **Level 2 Support Analyst** | Mar 2011 - Mar 2012
-- Supported UOL subscribers with modems, browsers, email, antivirus, online backup, VoIP, and other digital services.
-
-### Atento Brasil
-**Call Center Agent** | Apr 2010 - Aug 2010
-- Assisted merchants with transactions on the Cielo network, negotiated fees and terms, and supported the use of POS payment terminals.
+- Provided technical support to UOL ISP product and service subscribers, including security suites for desktop OS and mobile devices, backup, webmail, web browsing, VoIP systems, and Broadband or Dial-Up modem configurations.
 
 ## EDUCATION
 
@@ -64,16 +68,23 @@ Universidade Anhembi Morumbi | 2014 - 2019 | Completed
 **Physics** | **Teaching Licensure and Bachelor's Degree Programs**  
 Universidade Federal do Pará | 2006 - 2009 | Three years completed, degree not completed
 
-## ADDITIONAL EDUCATION
+## ADDITIONAL COURSES
 
-C# Courses: C# and Object-Oriented Programming Training; C# Part 3: Understanding Inheritance and Interfaces.
+C# and Object-Oriented Programming Training;<br>
+Python;<br>
+Hardware Maintenance;<br>
+ITSM (TSC), Citrix, Information Security, Networks, Servers, and Audit Processes.
 
-## LANGUAGES AND AVAILABILITY
+## LANGUAGES
 
-Intermediate English: technical reading and communication.
+Intermediate English: technical reading, writing, and communication.<br>
+Basic Spanish: reading, writing, and communication.
 
-Available for recruitment processes. Interested in on-site work in São Paulo, hybrid, or remote, under CLT or independent contractor (PJ) arrangements.
+## AVAILABILITY
+
+Available for recruitment processes.<br>
+Interested in on-site work in São Paulo, hybrid, or remote, under CLT or independent contractor (PJ) arrangements.
 
 ---
 <br>
-<a href="Adriano_Paz_Resume_26ITPT.pdf" download style="display: inline-block; padding: 8px 16px; background-color: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">Download</a>
+<a href="Adriano_Paz_Resume_26ITEN.pdf" download style="display: inline-block; padding: 8px 16px; background-color: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">Download</a>

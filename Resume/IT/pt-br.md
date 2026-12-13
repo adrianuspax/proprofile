@@ -2,7 +2,7 @@
 
 **Suporte Técnico e Tecnologia da Informação**
 
-São Paulo, SP | (11) 98153-8207 | contato@adrianopaz.com  
+[São Paulo, SP](https://maps.app.goo.gl/xqgF6997sYKzTwFE8) | [(11) 98153-8207](https://wa.me/5511981538207) | contato@adrianopaz.com  
 LinkedIn: [adrianospaz](https://www.linkedin.com/in/adrianospaz) | GitHub: [adrianuspax](https://github.com/adrianuspax)
 
 ---
@@ -15,10 +15,10 @@ Experiência internacional na Coreia do Sul. Conhecimentos em C# e Unity complem
 
 ## COMPETÊNCIAS
 
-- **Suporte técnico:** Field Services, atendimento presencial e remoto, triagem, diagnóstico, testes, resolução e escalonamento de chamados.
-- **Ambientes e infraestrutura:** Windows, Linux como usuário, redes TCP/IP, microinformática, aplicações empresariais, softwares, hardware e dispositivos.
-- **Automação e desenvolvimento:** scripts em CMD, PowerShell e Python; C#, Unity, programação orientada a objetos, lógica de aplicações e boas práticas de código.
-- **Relacionamento e capacitação:** análise de necessidades, comunicação com usuários, treinamento de profissionais e criação de simuladores para apoio ao atendimento.
+- **Suporte técnico:** Field Services, atendimento presencial e remoto, triagem, diagnóstico, testes, resolução e escalonamento de chamados com profundo troubleshooting com atenção a processos, prazos, SLAs e indicadores de qualidade.
+- **Ambientes e infraestrutura:** Windows, Linux, redes TCP/IP, Microsoft Exchange, aplicações empresariais, softwares e hardware; Active Directory, ITSM e Citrix; Implementação, consultas e monitoramento de SQL/MySQL servers, APIs, VPN, Zabbix e Grafana; Servidores, cloud computing e virtual machine com Microsoft Azure, AWS e Google Cloud; Suites de aplicativos com Microsoft Office 365, Open Office e Google Workspace; Gestão de ativos de TI e controle de inventário.
+- **Automação e desenvolvimento:** scripts em CMD, PowerShell e Python; C#, versionamento de código com GitHub e boas práticas; Utilização de Inteligências Artificiais, agentes de IA e CLI.
+- **Relacionamento e capacitação:** análise de necessidades, boa comunicação escrita e verbal com usuários, instrutor e treinamentos com usuários e atendentes.
 
 ## EXPERIÊNCIAS PROFISSIONAIS
 
@@ -26,35 +26,39 @@ Experiência internacional na Coreia do Sul. Conhecimentos em C# e Unity complem
 **C# / Unity Software Developer — Technical Lead**  
 nov 2020 – out 2026 | Coreia do Sul
 
-- Programação da interface e da lógica do VAPOR em Unity/C#, incluindo funcionalidades, interações e fluxos de navegação de uma aplicação mobile em uso por clientes.
-- Otimização das aplicações no Unity e aplicação de boas práticas em C#, com foco em desempenho, organização e manutenção do código.
-- Coordenação da equipe Unity, com distribuição de tarefas, revisão de código e participação nas decisões de arquitetura e organização do código.
-- Planejamento técnico e acompanhamento das entregas, contribuindo para definir funcionalidades, prioridades e tecnologias de software e hardware.
-- Implementação de interfaces e fluxos de uso, conectando as necessidades do produto à lógica e às interações da aplicação.
+- Programação da interface e da lógica do VAPOR em Unity/C#, incluindo funcionalidades, interações e UI/UX de uma aplicação mobile em uso por clientes.
+- Otimização das aplicações no Unity e boas práticas em codificação em C# e versionamento de código, com foco em desempenho, organização, manutenabilidade e escalabilidade do projeto.
+- Coordenação da equipe Unity, com distribuição de tarefas, revisão de código e participação nas decisões de arquitetura e organização do código com documentação de processos e Logbook. Planejamento técnico e acompanhamento, contribuindo para definir funcionalidades, prioridades de tecnologias de software e hardware.
+- Implementação de UI/UX, conectando as necessidades do produto à lógica e interações do app.
+- Implementação e acompanhamento de monitoramento lançando mão de ferramentas, sistemas e cloud computing, Zabbix, Grafana, Docker, Servidores Linux, Microsoft Azure, AWS e Google Cloud, Virtual Machine e VPN corporativa.
+- Implementação e consultas SQL/MySQL Server e APIs em backend com Django, Flutter e React.
+- Uso de IA na documentação, codificação, design, UI/UX e otimização de performance: ChatGPT/Codex, Gemini/Antigravity, Claude e GitHub Copilot.
 
-**Projeto em produção:** VAPOR, aplicativo de avaliação física e acompanhamento de exercícios.  
+**Projeto:** VAPOR, aplicativo de avaliação e acompanhamento físico com captura de movimento  
 [vapor.fit/PT-BR.html](https://vapor.fit/PT-BR.html)
 
 ### TIVIT
 fev 2012 - nov 2020 | São Paulo, SP
 
 **Field Services** | jun 2016 - nov 2020
-- Suporte a usuários internos e externos, com diagnóstico, implementação e teste de soluções em redes, sistemas operacionais, aplicações empresariais, software e hardware.
+- Prestação de suporte técnico a usuários e clientes internos e externos, com análise, diagnóstico, implementação e validação de soluções em redes, VPN, sistemas operacionais, aplicações corporativas, softwares e hardwares.
+- Gestão e acompanhamento de incidentes, requisições e mudanças, com atenção a processos, prazos, SLAs e indicadores de qualidade.
+- Suporte a Microsoft 365, Google Workspace, Active Directory e Exchange. Criação e execução de scripts em CMD e PowerShell para automatizar tarefas.
+- Gestão de ativos de TI e controle de inventário, incluindo registro, organização e rastreabilidade dos equipamentos.
 
 **Técnico de Suporte I** | out 2014 - jun 2016
-- Suporte de primeiro nível em microinformática, análise da complexidade dos problemas e resolução ou encaminhamento de chamados conforme os processos de cada cliente.
+- Responder pelo suporte técnico de primeiro nível, analisando os problemas apresentados, identificando a complexidade técnica, atuando na solução do problema apresentado em ambiente de TI com as solicitações que demandam ações de suporte em microinformática dos clientes a fim de entender e avaliar se as necessidades estão dentro do escopo de atendimento ou direcionar o chamado para o grupo de suporte específico, de acordo com os processos estabelecidos para cada cliente.
+- Uso de ferramentas como máquinas virtuais, ITSM, Citrix, Active Directory, cmd e powershell.
 
 **Analista de retorno técnico nível 2** | fev 2012 - out 2014
-- Desenvolvimento de simuladores com ferramentas Adobe, publicados na intranet para apoiar o atendimento aos clientes UOL, e realização de treinamentos para a equipe.
-- Suporte a assinantes UOL em conectividade, dispositivos e serviços digitais, com acompanhamento de chamados e fluxos de atendimento.
+- Desenvolvimento de simuladores publicados em intranet para o auxílio na prestação de serviços dos funcionários para os clientes do provedor UOL.
+- Aplicação de treinamentos e capacitação para os mesmos funcionários.
+- Prestação de suporte aos assinantes do provedor UOL, contatando-os e auxiliando-os nas resoluções de problemas relacionados aos produtos oferecidos por tal como antivírus, softwares para backups, cursos online, webmail e revelação digital além, de auxílios em configurações de modems Banda Larga, Dial-up e smartphones/tablets, navegadores e gerenciadores de e-mails.
+- Tratamento de Workflows e Followups.
 
 ### Tellus LA
 **Analista de Suporte Nível 2** | mar 2011 - mar 2012
-- Suporte aos assinantes UOL em modems, navegadores, e-mail, antivírus, backup online, VoIP e outros serviços digitais.
-
-### Atento Brasil
-**Teleoperador** | abr 2010 - ago 2010
-- Atendimento a comerciantes sobre transações na rede Cielo, negociação de taxas e prazos e suporte ao uso de terminais de pagamento POS.
+- Suporte técnico auxiliando os assinantes de produtos e serviços do provedor UOL incluindo suíte de proteções para SO de computadores e aparelhos mobiles, backup, webmail, navegação na web, sistema VoIP e configurações de modems Banda Larga ou Dial-Up.
 
 ## FORMAÇÃO ACADÊMICA
 
@@ -64,13 +68,18 @@ Universidade Anhembi Morumbi | 2014 - 2019 | Concluído
 **Física** | **Licenciatura e bacharelado**  
 Universidade Federal do Pará | 2006 - 2009 | Três anos cursados, não concluído
 
-## FORMAÇÃO COMPLEMENTAR
+## CURSOS COMPLEMENTARES
 
-Formação C# e orientação a objetos;
+Formação C# e orientação a objetos;<br>
+Python;<br>
+Manutenção de Hardware; ITSM (TSC), Citrix, segurança da informação, redes, servidores e processos de auditoria.
 
-## IDIOMAS E DISPONIBILIDADE
+## IDIOMAS
 
-Inglês intermediário: leitura técnica, escrita e comunicação.
+Inglês intermediário: leitura técnica, escrita e comunicação.<br>
+Espanhol básico: leitura, escrita e comunicação.
+
+## Disponibilidade
 
 Disponível para processos seletivos.<br>
 Interesse em trabalho presencial em São Paulo, híbrido ou remoto, com contratação CLT ou PJ.
