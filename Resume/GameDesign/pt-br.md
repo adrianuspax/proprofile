@@ -83,4 +83,4 @@ Disponível para processos seletivos. Interesse em trabalho presencial em São P
 
 ---
 <br>
-<a href="../../assets/Resumes/GameDesign/Adriano_Paz_Currículo_26GDPT.pdf" download style="display: inline-block; padding: 8px 16px; background-color: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">Baixar</a>
+<a href="../../assets/Resumes/PDF/GameDesign/Adriano_Paz_Currículo_26GDPT.pdf" download style="display: inline-block; padding: 8px 16px; background-color: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">Baixar</a>
