@@ -2,7 +2,7 @@
 
 **C# Development and IT**
 
-São Paulo, SP | (11) 98153-8207 | contato@adrianopaz.com  
+[São Paulo, SP](https://maps.app.goo.gl/xqgF6997sYKzTwFE8) | [(11) 98153-8207](https://wa.me/5511981538207) | [contato@adrianopaz.com](mailto:contato@adrianopaz.com)  
 LinkedIn: [adrianospaz](https://www.linkedin.com/in/adrianospaz) | GitHub: [adrianuspax](https://github.com/adrianuspax)
 
 ---
@@ -66,13 +66,20 @@ Universidade Anhembi Morumbi | 2014 - 2019 | Completed
 **Physics** | **Teaching Licensure and Bachelor's Degree Programs**  
 Universidade Federal do Pará | 2006 - 2009 | Three years completed, degree not completed
 
-## ADDITIONAL EDUCATION
+## ADDITIONAL COURSES
 
-C# Courses: C# and Object-Oriented Programming Training; C# Part 3: Understanding Inheritance and Interfaces.
+Alura Cursos Online | C# and Object-Oriented Programming Training<br>
+LinkedIn Learning | JavaScript Essential Training<br>
+LinkedIn Learning | HTML Essential Training<br>
+Alura Cursos Online | Dart: Understanding Object-Oriented Programming<br>
+Alura Cursos Online | Flutter: Widgets, Stateless, Stateful, Images, and Animations<br>
+LinkedIn Learning | Learning Python
 
-## LANGUAGES AND AVAILABILITY
+## LANGUAGES
 
-Intermediate English: technical reading and communication.
+Intermediate English: technical reading, writing, and communication.
+
+## AVAILABILITY
 
 Available for recruitment processes. Interested in on-site work in São Paulo, hybrid, or remote, under CLT or independent contractor (PJ) arrangements.
 

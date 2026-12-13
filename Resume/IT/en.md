@@ -2,7 +2,7 @@
 
 **Technical Support and Information Technology**
 
-[São Paulo, SP](https://maps.app.goo.gl/xqgF6997sYKzTwFE8) | [(11) 98153-8207](https://wa.me/5511981538207) | contato@adrianopaz.com  
+[São Paulo, SP](https://maps.app.goo.gl/xqgF6997sYKzTwFE8) | [(11) 98153-8207](https://wa.me/5511981538207) | [contato@adrianopaz.com](mailto:contato@adrianopaz.com)  
 LinkedIn: [adrianospaz](https://www.linkedin.com/in/adrianospaz) | GitHub: [adrianuspax](https://github.com/adrianuspax)
 
 ---
