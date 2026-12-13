@@ -87,4 +87,4 @@ Interested in on-site work in São Paulo, hybrid, or remote, under CLT or indepe
 
 ---
 <br>
-<a href="Adriano_Paz_Resume_26ITEN.pdf" download style="display: inline-block; padding: 8px 16px; background-color: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">Download</a>
+<a href="../../assets/Resumes/IT/Adriano_Paz_Resume_26ITEN.pdf" download style="display: inline-block; padding: 8px 16px; background-color: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">Download</a>
