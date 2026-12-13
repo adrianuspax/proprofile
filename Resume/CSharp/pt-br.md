@@ -60,10 +60,10 @@ fev 2012 - nov 2020 | São Paulo, SP
 
 ## FORMAÇÃO ACADÊMICA
 
-**Design de Games e Mídia Digital | Bacharelado**  
+**Game Design** | **Bacharelado**  
 Universidade Anhembi Morumbi | 2014 - 2019 | Concluído
 
-**Física | Licenciatura e bacharelado**  
+**Física** | **Licenciatura e bacharelado**  
 Universidade Federal do Pará | 2006 - 2009 | Três anos cursados, não concluído
 
 ## FORMAÇÃO COMPLEMENTAR

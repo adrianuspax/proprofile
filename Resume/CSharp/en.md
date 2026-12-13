@@ -60,10 +60,10 @@ Feb 2012 - Nov 2020 | São Paulo, SP
 
 ## EDUCATION
 
-**Game Design and Digital Media | Bachelor's Degree**  
+**Game Design and Digital Media** | **Bachelor's Degree**  
 Universidade Anhembi Morumbi | 2014 - 2019 | Completed
 
-**Physics | Teaching Licensure and Bachelor's Degree Programs**  
+**Physics** | **Teaching Licensure and Bachelor's Degree Programs**  
 Universidade Federal do Pará | 2006 - 2009 | Three years completed, degree not completed
 
 ## ADDITIONAL EDUCATION

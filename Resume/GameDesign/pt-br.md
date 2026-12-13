@@ -61,10 +61,10 @@ Atendimento a comerciantes sobre transações na rede Cielo, negociação de tax
 
 ## FORMAÇÃO ACADÊMICA
 
-**Design de Games e Mídia Digital | Bacharelado**  
+**Game Design & Digital Media** | **Bacharelado**  
 Universidade Anhembi Morumbi | 2014 - 2019 | Concluído
 
-**Física | Licenciatura e bacharelado**  
+**Física** | **Licenciatura e bacharelado**  
 Universidade Federal do Pará | 2006 - 2009 | Três anos cursados, não concluído
 
 ## FORMAÇÃO COMPLEMENTAR

@@ -58,21 +58,22 @@ fev 2012 - nov 2020 | São Paulo, SP
 
 ## FORMAÇÃO ACADÊMICA
 
-**Design de Games e Mídia Digital | Bacharelado**  
+**Game Design** | **Bacharelado**  
 Universidade Anhembi Morumbi | 2014 - 2019 | Concluído
 
-**Física | Licenciatura e bacharelado**  
+**Física** | **Licenciatura e bacharelado**  
 Universidade Federal do Pará | 2006 - 2009 | Três anos cursados, não concluído
 
 ## FORMAÇÃO COMPLEMENTAR
 
-Cursos de C#: Formação C# e orientação a objetos; C# parte 3: entendendo herança e interface.
+Formação C# e orientação a objetos;
 
 ## IDIOMAS E DISPONIBILIDADE
 
-Inglês intermediário: leitura técnica e comunicação.
+Inglês intermediário: leitura técnica, escrita e comunicação.
 
-Disponível para processos seletivos. Interesse em trabalho presencial em São Paulo, híbrido ou remoto, com contratação CLT ou PJ.
+Disponível para processos seletivos.<br>
+Interesse em trabalho presencial em São Paulo, híbrido ou remoto, com contratação CLT ou PJ.
 
 ---
 <br>
