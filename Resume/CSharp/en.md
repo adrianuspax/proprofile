@@ -1,6 +1,6 @@
 # Adriano Sampaio Paz
 
-**C# Development and IT**
+**.NET / C# Development**
 
 [São Paulo, SP](https://maps.app.goo.gl/xqgF6997sYKzTwFE8) | [(11) 98153-8207](https://wa.me/5511981538207) | [contato@adrianopaz.com](mailto:contato@adrianopaz.com)  
 LinkedIn: [adrianospaz](https://www.linkedin.com/in/adrianospaz) | GitHub: [adrianuspax](https://github.com/adrianuspax)
@@ -11,26 +11,28 @@ LinkedIn: [adrianospaz](https://www.linkedin.com/in/adrianospaz) | GitHub: [adri
 
 I am a C# developer with more than five years of professional Unity experience, working on mobile applications used by clients, interface and feature development, optimization, code review, and technical organization.
 
-I seek to apply this foundation in C#, best practices, and problem-solving to back-end development and corporate applications in .NET, while also developing front-end skills as needed. My approximately ten-year career in IT Support and at a South Korean startup has strengthened my communication, collaboration, adaptability, and teamwork. I want to contribute with quality and deepen my knowledge of APIs, databases, architecture, testing, and production environments.
+I seek to apply this foundation in C#, best practices, and problem-solving to back-end development and corporate applications in .NET, while also developing front-end skills as needed. My approximately ten-year career in IT Support and at a South Korean startup has strengthened my communication, collaboration, adaptability, and teamwork. I want to contribute with quality and deepen my knowledge of APIs, databases, architecture, cloud computing, testing, and production environments.
 
 Therefore, I seek an opportunity to enter and grow in this field, contributing from the outset with development experience. I am committed to deepening my knowledge of APIs, databases, software architecture, testing, and production environments.
 
 ## SKILLS
 
-- **Development:** C#, object-oriented programming, application logic, interfaces, Unity optimization, and best practices for code organization, maintainability, and Clean Code.
-- **Technical leadership:** team coordination, code review, collaborative architecture decisions, development planning, and project management.
+- **Development:** Proficiency in C# and OOP, best practices, SOLID, and Design Patterns; User Interface and User Experience; Knowledge of JSON, HTML, CSS, JavaScript, TypeScript, Dart, and Python, as well as their frameworks: React, Django, and Flutter; Implementation and querying of SQL/MySQL Server and APIs; Servers, cloud computing, and virtual machines with Microsoft Azure, AWS, and Google Cloud; Code versioning with Git and GitHub; Use of AI with agents and CLI.
+- **Technical leadership:** team coordination, code review, collaborative architecture decisions, development planning, and project management with documentation and logbook.
 
 ## PROFESSIONAL EXPERIENCE
 
 ### Expers INC
-**C# and Unity Developer with Technical Leadership Responsibilities**  
+**C# / Unity Software Developer — Technical Lead**  
 Nov 2020 – Oct 2026 | South Korea
 
-- Developed VAPOR's interface and logic in Unity/C#, including features, interactions, and navigation flows for a mobile application used by clients.
-- Optimized Unity applications and applied C# programming best practices, with a focus on performance, code organization, and maintainability.
-- Coordinated the Unity team, distributed tasks, reviewed code, and participated in architecture and code-organization decisions.
-- Performed technical planning and monitored deliveries, helping define features, priorities, and software and hardware technologies.
-- Implemented interfaces and user flows, connecting product needs to application logic and interactions.
+- Developed VAPOR's interface and logic in Unity/C#, including features, interactions, and UI/UX for a mobile application used by clients.
+- Optimized Unity applications and applied C# coding best practices and version control, focusing on performance, organization, maintainability, and project scalability.
+- Coordinated the Unity team, distributing tasks, reviewing code, and participating in architecture and code-organization decisions with process documentation and Logbook. Technical planning and monitoring, helping define features and software and hardware technology priorities.
+- Implemented UI/UX, connecting product needs to the app's logic and interactions.
+- Implemented and managed monitoring using tools, systems, and cloud computing: Zabbix, Grafana, Docker, Linux Servers, Microsoft Azure, AWS, Google Cloud, Virtual Machines, and corporate VPN.
+- Implemented and queried SQL/MySQL Server and backend APIs with Django, Flutter, and React.
+- Used AI for documentation, coding, design, UI/UX, and performance optimization: ChatGPT/Codex, Gemini/Antigravity, Claude, and GitHub Copilot.
 
 **Production project:** VAPOR, a physical assessment and exercise-tracking application.  
 [vapor.fit/PT-BR.html](https://vapor.fit/PT-BR.html)
@@ -68,21 +70,20 @@ Universidade Federal do Pará | 2006 - 2009 | Three years completed, degree not 
 
 ## ADDITIONAL COURSES
 
-Alura Cursos Online | C# and Object-Oriented Programming Training<br>
-LinkedIn Learning | JavaScript Essential Training<br>
-LinkedIn Learning | HTML Essential Training<br>
-Alura Cursos Online | Dart: Understanding Object-Oriented Programming<br>
-Alura Cursos Online | Flutter: Widgets, Stateless, Stateful, Images, and Animations<br>
-LinkedIn Learning | Learning Python
+- C# and Object-Oriented Programming Training
+- Flutter: Widgets, Stateless, Stateful, Images, and Animations
+- Python for Data Science Essential Training
+- JavaScript Essential Training
 
 ## LANGUAGES
 
-Intermediate English: technical reading, writing, and communication.
+- Intermediate English: technical reading, writing, and communication
+- Basic Spanish
 
 ## AVAILABILITY
 
 Available for recruitment processes. Interested in on-site work in São Paulo, hybrid, or remote, under CLT or independent contractor (PJ) arrangements.
 
 ---
-<br>
+
 <a href="../../assets/Resumes/PDF/CSharp/Adriano_Paz_Resume_26DNEN.pdf" download style="display: inline-block; padding: 8px 16px; background-color: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">Download</a>

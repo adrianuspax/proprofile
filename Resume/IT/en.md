@@ -62,7 +62,7 @@ Feb 2012 - Nov 2020 | São Paulo, SP
 
 ## EDUCATION
 
-**Game Design** | **Bachelor's Degree**  
+**Game Design and Digital Media** | **Bachelor's Degree**  
 Universidade Anhembi Morumbi | 2014 - 2019 | Completed
 
 **Physics** | **Teaching Licensure and Bachelor's Degree Programs**  
@@ -70,21 +70,20 @@ Universidade Federal do Pará | 2006 - 2009 | Three years completed, degree not 
 
 ## ADDITIONAL COURSES
 
-Alura Cursos Online | C# and Object-Oriented Programming Training;<br>
-LinkedIn Learning | Learning Python;<br>
-Microlins | Hardware Maintenance;<br>
-TIVIT | ITSM (TSC), Citrix, Information Security, Networks, Servers, and Audit Processes.
+- C# and Object-Oriented Programming Training
+- Python
+- Hardware Maintenance
+- ITSM (TSC), Citrix, Information Security, Networks, Servers, and Audit Processes
 
 ## LANGUAGES
 
-Intermediate English: technical reading, writing, and communication.<br>
-Basic Spanish: reading, writing, and communication.
+- Intermediate English: technical reading, writing, and communication
+- Basic Spanish
 
 ## AVAILABILITY
 
-Available for recruitment processes.<br>
-Interested in on-site work in São Paulo, hybrid, or remote, under CLT or independent contractor (PJ) arrangements.
+Available for recruitment processes. Interested in on-site work in São Paulo, hybrid, or remote, under CLT or independent contractor (PJ) arrangements.
 
 ---
-<br>
+
 <a href="../../assets/Resumes/PDF/IT/Adriano_Paz_Resume_26ITEN.pdf" download style="display: inline-block; padding: 8px 16px; background-color: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">Download</a>

@@ -62,7 +62,7 @@ fev 2012 - nov 2020 | São Paulo, SP
 
 ## FORMAÇÃO ACADÊMICA
 
-**Game Design** | **Bacharelado**  
+**Design de Games e Mídia Digital** | **Bacharelado**  
 Universidade Anhembi Morumbi | 2014 - 2019 | Concluído
 
 **Física** | **Licenciatura e bacharelado**  
@@ -70,21 +70,20 @@ Universidade Federal do Pará | 2006 - 2009 | Três anos cursados, não concluí
 
 ## CURSOS COMPLEMENTARES
 
-Alura Cursos Online | Formação C# e orientação a objetos;<br>
-LinkedIn Learning | Descubra o Python;<br>
-Microlins | Manutenção de Hardware;<br>
-TIVIT | ITSM (TSC), Citrix, segurança da informação, redes, servidores e processos de auditoria
+- Formação C# e orientação a objetos
+- Python
+- Manutenção de Hardware
+- ITSM (TSC), Citrix, segurança da informação, redes, servidores e processos de auditoria
 
 ## IDIOMAS
 
-Inglês intermediário: leitura técnica, escrita e comunicação.<br>
-Espanhol básico: leitura, escrita e comunicação.
+- Inglês intermediário: leitura técnica, escrita e comunicação
+- Espanhol básico
 
-## Disponibilidade
+## DISPONIBILIDADE
 
-Disponível para processos seletivos.<br>
-Interesse em trabalho presencial em São Paulo, híbrido ou remoto, com contratação CLT ou PJ.
+Disponível para processos seletivos. Interesse em trabalho presencial em São Paulo, híbrido ou remoto, com contratação CLT ou PJ.
 
 ---
-<br>
+
 <a href="../../assets/Resumes/PDF/IT/Adriano_Paz_Currículo_26TIPT.pdf" download style="display: inline-block; padding: 8px 16px; background-color: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">Baixar</a>

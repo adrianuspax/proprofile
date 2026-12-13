@@ -13,6 +13,14 @@ Desenvolvedor Unity/C# com mais de cinco anos de experiência profissional em st
 
 Foco em desenvolvimento Unity/C# para jogos 2D e 3D e aplicações interativas, com interesse em projetos mobile, Web, PC e consoles, incluindo realidade aumentada e virtual.
 
+## COMPETÊNCIAS TÉCNICAS
+
+- **Programação e Unity:** Proficiência em C# e Programação Orientada a Objeto, conceitos SOLID e Design Patterns; User Interface e User Experience; Otimização com boas práticas em programação e configurações com o uso do Unity Profiling; Versionamento de código com Git e GitHub; Uso de Inteligências Artificiais com agentes e Command Line Interface.
+- **Arte e animação 3D:** Autodesk Maya para modelagem, tratamento de malhas, rig e animação; 3DCoat para texturização; Photoshop para tratamento de imagens.
+- **Design e áudio:** Sound Design com ferramentas de código aberto e proprietárias.
+- **Liderança técnica:** coordenação de equipe, revisão de código, decisões colaborativas de arquitetura, planejamento de desenvolvimento e gestão de projetos com documentação e logbook.
+- **Conhecimentos iniciais:** shaders para Unity e Blender, em desenvolvimento.
+
 ## EXPERIÊNCIA PROFISSIONAL
 
 ### Expers INC
@@ -20,27 +28,20 @@ Foco em desenvolvimento Unity/C# para jogos 2D e 3D e aplicações interativas, 
 nov 2020 - atual | Coreia do Sul
 
 - Programação da interface e da lógica do VAPOR em Unity/C#, incluindo funcionalidades, interações e fluxos de navegação de uma aplicação mobile em uso por clientes.
-- Otimização de aplicações no Unity e aplicação de boas práticas de programação em C#, com foco em desempenho, organização e manutenção do código.
-- Coordenação da equipe Unity, com distribuição de tarefas, revisão de código e participação nas decisões de arquitetura e organização do código.
+- Otimização de aplicações no Unity e aplicação de boas práticas de programação em C#, com foco em desempenho, organização, manutenção e escalabilidade do código.
+- Coordenação da equipe Unity, com distribuição de tarefas, revisão de código e participação nas decisões de arquitetura e organização do projeto.
 - Planejamento técnico e acompanhamento das entregas, contribuindo para definir funcionalidades, prioridades e tecnologias de software e hardware.
 - Criação de interfaces e experiências de uso (UI/UX), conectando o design das telas à programação das interações no Unity.
 - Modelagem 3D, tratamento de malhas, criação de rigs e animações em Autodesk Maya, com preparação de recursos para utilização nos projetos Unity.
 - Texturização de recursos 3D com 3DCoat e tratamento de imagens e elementos visuais com Adobe Photoshop.
 - Produção e tratamento de áudio para as aplicações, utilizando ferramentas de design de som de código aberto e proprietárias.
 - Atuação em experiências de realidade aumentada no Unity e na composição de recursos visuais, animações e interações da aplicação.
+- Implementação e acompanhamento de monitoramento lançando mão de ferramentas, sistemas e cloud computing, Zabbix, Grafana, Docker, Servidores Linux, Microsoft Azure, AWS e Google Cloud, Virtual Machine e VPN corporativa.
+- Implementação e consultas SQL/MySQL Server e APIs em backend com Django, Flutter e React.
+- Uso de IA na documentação, codificação, design, UI/UX e otimização de performance: ChatGPT/Codex, Gemini/Antigravity, Claude e GitHub Copilot.
 
-**Projeto em produção:** VAPOR, aplicativo de avaliação física e acompanhamento de exercícios.  
+**Projeto:** VAPOR, aplicativo de avaliação e acompanhamento físico com captura de movimento  
 [vapor.fit/PT-BR.html](https://vapor.fit/PT-BR.html)
-
-## COMPETÊNCIAS TÉCNICAS
-
-- **Programação e Unity:** C#, programação orientada a objetos, lógica de aplicações, interfaces e animações; vasta experiência em otimização e boas práticas de programação.
-- **Arte e animação 3D:** Autodesk Maya para modelagem, tratamento de malhas, rig e animação; 3DCoat para texturização; Photoshop para tratamento de imagens.
-- **Design e áudio:** Game Design, UI/UX e design de som com ferramentas de código aberto e proprietárias.
-- **Liderança técnica:** revisão de código, decisões colaborativas de arquitetura, coordenação de equipe e planejamento de entregas.
-- **Conhecimentos iniciais:** shaders para Unity e Blender, em desenvolvimento.
-
-## EXPERIÊNCIA ANTERIOR
 
 ### TIVIT
 fev 2012 - nov 2020 | São Paulo, SP
@@ -61,7 +62,7 @@ Atendimento a comerciantes sobre transações na rede Cielo, negociação de tax
 
 ## FORMAÇÃO ACADÊMICA
 
-**Game Design & Digital Media** | **Bacharelado**  
+**Design de Games e Mídia Digital** | **Bacharelado**  
 Universidade Anhembi Morumbi | 2014 - 2019 | Concluído
 
 **Física** | **Licenciatura e bacharelado**  
@@ -69,18 +70,19 @@ Universidade Federal do Pará | 2006 - 2009 | Três anos cursados, não concluí
 
 ## CURSOS COMPLEMENTARES
 
-Alura Cursos Online | Formação C# e orientação a objetos<br>
-Anhembi Morumbi |User Experience Design<br>
-Laureate Education | Design Thinking
+- Formação C# e programação orientada a objetos
+- User Experience Design
+- Design Thinking.
 
 ## IDIOMAS
 
-Inglês intermediário: leitura técnica, escrita e comunicação.
+- Inglês intermediário: leitura técnica, escrita e comunicação
+- Espanhol básico
 
-## Disponibilidade
+## DISPONIBILIDADE
 
 Disponível para processos seletivos. Interesse em trabalho presencial em São Paulo, híbrido ou remoto, com contratação CLT ou PJ.
 
 ---
-<br>
+
 <a href="../../assets/Resumes/PDF/GameDesign/Adriano_Paz_Currículo_26GDPT.pdf" download style="display: inline-block; padding: 8px 16px; background-color: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">Baixar</a>
