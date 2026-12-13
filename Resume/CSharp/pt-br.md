@@ -2,7 +2,7 @@
 
 **Desenvolvimento em C# e TI**
 
-São Paulo, SP | (11) 98153-8207 | contato@adrianopaz.com  
+[São Paulo, SP](https://maps.app.goo.gl/xqgF6997sYKzTwFE8) | [(11) 98153-8207](https://wa.me/5511981538207) | [contato@adrianopaz.com](mailto:contato@adrianopaz.com)  
 LinkedIn: [adrianospaz](https://www.linkedin.com/in/adrianospaz) | GitHub: [adrianuspax](https://github.com/adrianuspax)
 
 ---
@@ -66,13 +66,20 @@ Universidade Anhembi Morumbi | 2014 - 2019 | Concluído
 **Física** | **Licenciatura e bacharelado**  
 Universidade Federal do Pará | 2006 - 2009 | Três anos cursados, não concluído
 
-## FORMAÇÃO COMPLEMENTAR
+## CURSOS COMPLEMENTARES
 
-Cursos de C#: Formação C# e orientação a objetos; C# parte 3: entendendo herança e interface.
+Alura Cursos Online | Formação C# e orientação a objetos<br>
+LinkedIn Learning | JavaScript: Formação Básica<br>
+LinkedIn Learning | HTML: Formação Básica<br>
+Alura Cursos Online | Dart: entendendo a Orientação a Objetos<br>
+Alura Cursos Online | Flutter: Widgets, Stateless, Stateful, Imagens e Animações<br>
+LinkedIn Learning | Descubra o Python
 
-## IDIOMAS E DISPONIBILIDADE
+## IDIOMAS
 
-Inglês intermediário: leitura técnica e comunicação.
+Inglês intermediário: leitura técnica, escrita e comunicação.
+
+## Disponibilidade
 
 Disponível para processos seletivos. Interesse em trabalho presencial em São Paulo, híbrido ou remoto, com contratação CLT ou PJ.
 
