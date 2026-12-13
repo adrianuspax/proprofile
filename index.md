@@ -1,7 +1,3 @@
-# Português Brasileiro
- 
-Caso você queira acessar os conteúdos em português brasileiro, clique [aqui](Home/pt-br.md).
+# Language
 
-# English 
-
-If you want to access the contents in English, click [here](Home/en.md).
+[**Português Brasileiro**](Home/pt-br.md) | [**English**](Home/en.md)
