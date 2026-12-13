@@ -70,9 +70,10 @@ Universidade Federal do Pará | 2006 - 2009 | Três anos cursados, não concluí
 
 ## CURSOS COMPLEMENTARES
 
-Formação C# e orientação a objetos;<br>
-Python;<br>
-Manutenção de Hardware; ITSM (TSC), Citrix, segurança da informação, redes, servidores e processos de auditoria.
+Alura Cursos Online | Formação C# e orientação a objetos;<br>
+LinkedIn Learning | Descubra o Python;<br>
+Miccrolins | Manutenção de Hardware;<br>
+TIVIT | ITSM (TSC), Citrix, segurança da informação, redes, servidores e processos de auditoria
 
 ## IDIOMAS
 

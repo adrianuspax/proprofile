@@ -70,10 +70,10 @@ Universidade Federal do Pará | 2006 - 2009 | Three years completed, degree not 
 
 ## ADDITIONAL COURSES
 
-C# and Object-Oriented Programming Training;<br>
-Python;<br>
-Hardware Maintenance;<br>
-ITSM (TSC), Citrix, Information Security, Networks, Servers, and Audit Processes.
+Alura Cursos Online | C# and Object-Oriented Programming Training;<br>
+LinkedIn Learning | Learning Python;<br>
+Microlins | Hardware Maintenance;<br>
+TIVIT | ITSM (TSC), Citrix, Information Security, Networks, Servers, and Audit Processes.
 
 ## LANGUAGES
 
