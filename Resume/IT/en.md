@@ -61,12 +61,16 @@ Feb 2012 - Nov 2020 | São Paulo, SP
 **Level 2 Support Analyst** | Mar 2011 - Mar 2012
 - Provided technical support to UOL ISP product and service subscribers, including security suites for desktop OS and mobile devices, backup, webmail, web browsing, VoIP systems, and Broadband or Dial-Up modem configurations.
 
+### Atento Brasil
+**Call Center Agent** | Apr 2010 - Aug 2010  
+Assisted merchants with transactions on the Cielo network, negotiated fees and terms, and supported the use of POS payment terminals.
+
 ## EDUCATION
 
-**Game Design and Digital Media** | **Bachelor's Degree**  
+**Game Design** | **Bachelor's Degree**  
 Universidade Anhembi Morumbi | 2014 - 2019 | Completed
 
-**Physics** | **Teaching Licensure and Bachelor's Degree Programs**  
+**Physics** | **Bachelor's and Teaching Licensure**  
 Universidade Federal do Pará | 2006 - 2009 | Three years completed, degree not completed
 
 ## ADDITIONAL COURSES

@@ -36,7 +36,7 @@ nov 2020 – out 2026 | Coreia do Sul
 - Uso de IA na documentação, codificação, design, UI/UX e otimização de performance: ChatGPT/Codex, Gemini/Antigravity, Claude e GitHub Copilot.
 
 **Projeto:** VAPOR, aplicativo de avaliação e acompanhamento físico com captura de movimento  
-[vapor.fit/PT-BR.html](https://vapor.fit/PT-BR.html)
+[vapor.fit](https://vapor.fit/PT-BR.html)
 
 ### TIVIT
 fev 2012 - nov 2020 | São Paulo, SP
@@ -61,12 +61,16 @@ fev 2012 - nov 2020 | São Paulo, SP
 **Analista de Suporte Nível 2** | mar 2011 - mar 2012
 - Suporte técnico auxiliando os assinantes de produtos e serviços do provedor UOL incluindo suíte de proteções para SO de computadores e aparelhos mobiles, backup, webmail, navegação na web, sistema VoIP e configurações de modems Banda Larga ou Dial-Up.
 
+### Atento Brasil
+**Teleoperador** | abr 2010 - ago 2010  
+Atendimento a comerciantes sobre transações na rede Cielo, negociação de taxas e prazos e suporte ao uso de terminais de pagamento POS.
+
 ## FORMAÇÃO ACADÊMICA
 
-**Design de Games e Mídia Digital** | **Bacharelado**  
+**Game Design** | **Bacharelado**  
 Universidade Anhembi Morumbi | 2014 - 2019 | Concluído
 
-**Física** | **Licenciatura e bacharelado**  
+**Física** | **Bacharelado e licenciatura**  
 Universidade Federal do Pará | 2006 - 2009 | Três anos cursados, não concluído
 
 ## CURSOS COMPLEMENTARES
