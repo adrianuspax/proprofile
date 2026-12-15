@@ -56,7 +56,7 @@ nov 2020 - atual | Coreia do Sul
 - Atuação em experiências de realidade aumentada no Unity e na composição de recursos visuais, animações e interações da aplicação.
 - Implementação e acompanhamento de monitoramento lançando mão de ferramentas, sistemas e cloud computing, Zabbix, Grafana, Docker, Servidores Linux, Microsoft Azure, AWS e Google Cloud, Virtual Machine e VPN corporativa.
 - Implementação e consultas SQL/MySQL Server e APIs em backend com Django, Flutter e React.
-- Uso de IA na documentação, codificação, design, UI/UX e otimização de performance: ChatGPT/Codex, Gemini/Antigravity, Claude e GitHub Copilot.
+- Uso de IA na documentação, codificação, design, UI/UX e otimização de performance: ChatGPT com Codex, Gemini com Antigravity, Claude e GitHub Copilot.
 
 **Projeto:** VAPOR, aplicativo de avaliação e acompanhamento físico com captura de movimento  
 [vapor.fit](https://vapor.fit/?lang=pt)

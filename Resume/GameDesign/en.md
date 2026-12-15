@@ -54,7 +54,7 @@ Nov 2020 - Present | South Korea
 - Worked on augmented reality experiences in Unity and on the composition of visual assets, animations, and application interactions.
 - Implemented and managed monitoring using tools, systems, and cloud computing: Zabbix, Grafana, Docker, Linux Servers, Microsoft Azure, AWS, Google Cloud, Virtual Machines, and corporate VPN.
 - Implemented and queried SQL/MySQL Server and backend APIs with Django, Flutter, and React.
-- Used AI for documentation, coding, design, UI/UX, and performance optimization: ChatGPT/Codex, Gemini/Antigravity, Claude, and GitHub Copilot.
+- Used AI for documentation, coding, design, UI/UX, and performance optimization: ChatGPT and Codex, Gemini and Antigravity, Claude and Claude Code, and GitHub Copilot.
 
 **Project:** VAPOR, a physical assessment and tracking application with motion capture  
 [vapor.fit](https://vapor.fit/?lang=en)

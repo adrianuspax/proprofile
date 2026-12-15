@@ -51,7 +51,7 @@ nov 2020 – out 2026 | Coreia do Sul
 - Implementação de UI/UX, conectando as necessidades do produto à lógica e interações do app.
 - Implementação e acompanhamento de monitoramento lançando mão de ferramentas, sistemas e cloud computing, Zabbix, Grafana, Docker, Servidores Linux, Microsoft Azure, AWS e Google Cloud, Virtual Machine e VPN corporativa.
 - Implementação e consultas SQL/MySQL Server e APIs em backend com Django, Flutter e React.
-- Uso de IA na documentação, codificação, design, UI/UX e otimização de performance: ChatGPT/Codex, Gemini/Antigravity, Claude e GitHub Copilot.
+- Uso de IA na documentação, codificação, design, UI/UX e otimização de performance: ChatGPT e Codex, Gemini e Antigravity, Claude e GitHub Copilot.
 
 **Projeto em produção:** VAPOR, aplicativo de avaliação física e acompanhamento de exercícios.  
 [vapor.fit](https://vapor.fit/?lang=pt)
