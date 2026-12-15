@@ -1,5 +1,46 @@
 # Cursos Complementares
 
+---
+
+## Sumário
+
+- [Flutter: Widgets, Stateless, Stateful, Imagens e Animações](#flutter-widgets)
+- [Dart: entendendo a Orientação a Objetos](#dart-oo)
+- [Dart: criando e manipulando variáveis e listas](#dart-variaveis-listas)
+- [Formação C# e orientação a objetos](#formacao-csharp-oo)
+  - [C# Parte 9: entrada e saída (I/O) com streams](#pt9)
+  - [C# parte 8: List, lambda, linq](#pt8)
+  - [C# parte 7: Array e tipos genéricos](#pt7)
+  - [C# parte 6: Strings, expressões regulares e a classe Object](#pt6)
+  - [C# parte 5: bibliotecas DLLs, documentação e usando o NuGet](#pt5)
+  - [C# parte 4: entendendo exceções](#pt4)
+  - [C# parte 3: entendendo herança e interface](#pt3)
+  - [C# parte 2: Entendendo a Orientação a Objetos](#pt2)
+  - [C# parte 1: primeiros passos](#pt1)
+- [Python para Ciência de Dados: Formação Básica](#python-ciencia-dados)
+- [Reconhecimento de Faces e de Objeto com Python e Dlib](#reconhecimento-faces-dlib)
+- [Detecção de Objetos com YOLO, Darknet, OpenCV e Python](#deteccao-objetos-yolo)
+- [Rastreamentos de Objetos com Python e OpenCV](#rastreamento-objetos-opencv)
+- [Fundamentos de Comunicação](#fundamentos-comunicacao)
+- [Fundamentos de Gestão de Projetos](#fundamentos-gestao-projetos)
+- [HTML: Formação Básica](#html-formacao-basica)
+- [JavaScript: Formação Básica](#javascript-formacao-basica)
+- [User Experience Design](#user-experience-design)
+- [Descubra o Python](#descubra-o-python)
+- [Fundamentos da Programação](#fundamentos-programacao)
+- [Fundamentos de Análise de Dados](#fundamentos-analise-dados)
+- [Marcas Pessoais](#marcas-pessoais)
+- [Lógica de Programação (Fundação Bradesco)](#logica-programacao-bradesco)
+- [Lógica de Programação (SENAI)](#logica-programacao-senai)
+- [Design Thinking](#design-thinking)
+- [Intro To Computer Science Course](#intro-computer-science)
+- [Geração TI](#geracao-ti)
+- [Montagem e Manutenção de Computadores](#montagem-manutencao-computadores)
+- [Informática Básica](#informatica-basica)
+
+---
+
+<a id="flutter-widgets"></a>
 ## Flutter: Widgets, Stateless, Stateful, Imagens e Animações
 
 - Entendendo o Flutter e Android Studio
@@ -8,13 +49,14 @@
 - Inserindo imagens e animações
 - Aplicando boas práticas
 
-**Intituição**: Alura Cursos Online<br>
+**Instituição**: Alura Cursos Online<br>
 **Carga Horária**: 16h<br>
 **Emissão**: 02 de out. de 2023<br>
 **Código da credencial**: `8d366652-668f-4f5c-aae5-1ada1a0e2ec2`
 
 [Exibir Credencial ↪](https://cursos.alura.com.br/certificate/8d366652-668f-4f5c-aae5-1ada1a0e2ec2)
 
+<a id="dart-oo"></a>
 ## Dart: entendendo a Orientação a Objetos
 
 - Identificando programação Orientada a Objetos
@@ -23,13 +65,14 @@
 - Entendendo Herança
 - Entendendo polimorfismo e classes abstratas
 
-**Intituição**: Alura Cursos Online<br>
+**Instituição**: Alura Cursos Online<br>
 **Carga Horária**: 12h<br>
 **Emissão**: 30 de set. de 2023<br>
 **Código da credencial**: `c366e9b4-ef37-43f0-ad27-c38ed2ee25a5`
 
 [Exibir Credencial ↪](https://cursos.alura.com.br/certificate/c366e9b4-ef37-43f0-ad27-c38ed2ee25a5)
 
+<a id="dart-variaveis-listas"></a>
 ## Dart: criando e manipulando variáveis e listas
 
 - Identificando ambiente e funções
@@ -38,13 +81,14 @@
 - Utilizando laços de repetição
 - Realizando boas práticas
 
-**Intituição**: Alura Cursos Online<br>
+**Instituição**: Alura Cursos Online<br>
 **Carga Horária**: <br>
 **Emissão**: 25 de jun. de 2023<br>
 **Código da credencial**: `aa7a6dd4-7514-482f-84f5-c0dead0b6821`
 
 [Exibir Credencial ↪](https://cursos.alura.com.br/certificate/aa7a6dd4-7514-482f-84f5-c0dead0b6821)
 
+<a id="formacao-csharp-oo"></a>
 ## Formação C# e orientação a objetos
 
 - [C# parte 1: primeiros passos](#pt1)
@@ -57,7 +101,7 @@
 - [C# parte 8: List, lambda, linq](#pt8)
 - [C# Parte 9: entrada e saída (I/O) com streams](#pt9)
 
-**Intituição**: Alura Cursos Online<br>
+**Instituição**: Alura Cursos Online<br>
 **Carga Horária**: 72h<br>
 **Emissão**: 20 de jun. de 2023<br>
 **Código da credencial**: `068253da-9e24-4797-b904-0921b7c8ff3c`
@@ -73,7 +117,7 @@
 - O Flush e arquivos binarios
 - Streams da Console
 
-**Intituição**: Alura Cursos Online<br>
+**Instituição**: Alura Cursos Online<br>
 **Carga Horária**: 8h<br>
 **Emissão**: 20 de jun. de 2023<br>
 **Código da credencial**: `0718a1ac-32a2-4019-98c6-65abc5a94640`
@@ -90,7 +134,7 @@
 - OrderBy e expressões Lambda
 - Linq e operador Where
 
-**Intituição**: Alura Cursos Online<br>
+**Instituição**: Alura Cursos Online<br>
 **Carga Horária**: 8h<br>
 **Emissão**: 19 de mai. de 2023<br>
 **Código da credencial**: `92164440-df30-428c-ab82-656942db0743`
@@ -106,7 +150,7 @@
 - Indexadores e argumentos params
 - Começando com genéricos
 
-**Intituição**: Alura Cursos Online<br>
+**Instituição**: Alura Cursos Online<br>
 **Carga Horária**: 8h<br>
 **Emissão**: 21 de abr. de 2023<br>
 **Código da credencial**: `fad987cd-0cc8-4b84-a367-739ae8b8894d`
@@ -122,7 +166,7 @@
 - Expressões regulares
 - Classe Object
 
-**Intituição**: Alura Cursos Online<br>
+**Instituição**: Alura Cursos Online<br>
 **Carga Horária**: 8h<br>
 **Emissão**: 14 de abr. de 2023<br>
 **Código da credencial**: `a0ecd28a-3380-457b-8676-38c7e5c47066`
@@ -138,7 +182,7 @@
 - Documentando
 - NuGet
 
-**Intituição**: Alura Cursos Online<br>
+**Instituição**: Alura Cursos Online<br>
 **Carga Horária**: 8h<br>
 **Emissão**: 17 de mar. de 2023<br>
 **Código da credencial**: `111eba35-1581-4572-9570-27321f84ee96`
@@ -155,7 +199,7 @@
 - StackTrace e InnerException
 - Finally e using
 
-**Intituição**: Alura Cursos Online<br>
+**Instituição**: Alura Cursos Online<br>
 **Carga Horária**: 8h<br>
 **Emissão**: 10 de fev. de 2023<br>
 **Código da credencial**: `8fd0ecd2-9da1-4d1a-b32e-07133e56522c`
@@ -171,7 +215,7 @@
 - Mais herança e herança múltipla
 - Interfaces
 
-**Intituição**: Alura Cursos Online<br>
+**Instituição**: Alura Cursos Online<br>
 **Carga Horária**: 8h<br>
 **Emissão**: 26 de dez. de 2022<br>
 **Código da credencial**: `535ee6f8-92c9-4e33-8f69-170386802716`
@@ -188,7 +232,7 @@
 - Propriedades
 - Construtores e membros estáticos
 
-**Intituição**: Alura Cursos Online<br>
+**Instituição**: Alura Cursos Online<br>
 **Carga Horária**: 8h<br>
 **Emissão**: 09 de mai. de 2022<br>
 **Código da credencial**: `b505c0e0-e9ef-45bf-9f32-d98bbbaf796d`
@@ -205,160 +249,178 @@
 - Controle de fluxo com IF
 - Controle de fluxo com laços de repetição
 
-**Intituição**: Alura Cursos Online<br>
+**Instituição**: Alura Cursos Online<br>
 **Carga Horária**: 8h<br>
 **Emissão**: 26 de set. de 2021<br>
 **Código da credencial**: `68cbdaf6-1ba6-4053-9ab1-de5752b482a4`
 
 [Exibir Credencial ↪](https://cursos.alura.com.br/certificate/68cbdaf6-1ba6-4053-9ab1-de5752b482a4)
 
+<a id="python-ciencia-dados"></a>
 ## Python para Ciência de Dados: Formação Básica
 
-**Intituição**: LinkedIn Learning<br>
+**Instituição**: LinkedIn Learning<br>
 **Carga Horária**: 4h<br>
 **Emissão**: 17 de dez. de 2020<br>
 **Código da credencial**: `ARgE7p35D-l9QE9PN386H571Z3s4`
 
 [Exibir Credencial ↪ XXX]()
 
+<a id="reconhecimento-faces-dlib"></a>
 ## Reconhecimento de Faces e de Objeto com Python e Dlib
 
-**Intituição**: Udemy<br>
+**Instituição**: Udemy<br>
 **Carga Horária**: 7h<br>
 **Emissão**: 11 de dez. de 2020<br>
 **Código da credencial**: `UC-6f3e4cb1-5557-463c-89c8-6f48e75a0b34`
 
 [Exibir Credencial ↪](https://www.udemy.com/certificate/UC-6f3e4cb1-5557-463c-89c8-6f48e75a0b34/)
 
+<a id="deteccao-objetos-yolo"></a>
 ## Detecção de Objetos com YOLO, Darknet, OpenCV e Python
 
-**Intituição**: Udemy<br>
+**Instituição**: Udemy<br>
 **Carga Horária**: 9.5h<br>
 **Emissão**: 05 de dez. de 2020<br>
 **Código da credencial**: `UC-4f16e8ce-34d7-424e-beb8-e8bf6496792f`
 
 [Exibir Credencial ↪](https://www.udemy.com/certificate/UC-4f16e8ce-34d7-424e-beb8-e8bf6496792f/)
 
+<a id="rastreamento-objetos-opencv"></a>
 ## Rastreamentos de Objetos com Python e OpenCV
 
-**Intituição**: Udemy<br>
+**Instituição**: Udemy<br>
 **Carga Horária**: 5h<br>
 **Emissão**: 04 de dez. de 2020<br>
 **Código da credencial**: `UC-285ec3d1-f0eb-44b3-8e7f-b1da8f6678dc`
 
 [Exibir Credencial ↪](https://www.udemy.com/certificate/UC-285ec3d1-f0eb-44b3-8e7f-b1da8f6678dc/)
 
+<a id="fundamentos-comunicacao"></a>
 ## Fundamentos de Comunicação
 
-**Intituição**: LinkedIn Learning<br>
+**Instituição**: LinkedIn Learning<br>
 **Carga Horária**: 1h<br>
 **Emissão**: 07 de jul. de 2020<br>
 **Código da credencial**: `AfB9izPmGS0QidZ2R5inE48BaKJT`
 
 [Exibir Credencial ↪ XXX]()
 
+<a id="fundamentos-gestao-projetos"></a>
 ## Fundamentos de Gestão de Projetos
 
-**Intituição**: LinkedIn Learning<br>
+**Instituição**: LinkedIn Learning<br>
 **Carga Horária**: 3h<br>
 **Emissão**: 07 de jul. de 2020<br>
 **Código da credencial**: `AdwEugjdwVtkhS3SOCnRUDcPTWAG`
 
 [Exibir Credencial ↪ XXX]()
 
+<a id="html-formacao-basica"></a>
 ## HTML: Formação Básica
 
-**Intituição**: LinkedIn Learning<br>
+**Instituição**: LinkedIn Learning<br>
 **Carga Horária**: 2h<br>
 **Emissão**: 05 de jul. de 2020<br>
 **Código da credencial**: `Ad0bIKqwvm97waoxiLdSeSNW8Tpn`
 
 [Exibir Credencial ↪ XXX]()
 
+<a id="javascript-formacao-basica"></a>
 ## JavaScript: Formação Básica
 
-**Intituição**: LinkedIn Learning<br>
+**Instituição**: LinkedIn Learning<br>
 **Carga Horária**: 4h<br>
 **Emissão**: 29 de jun. de 2020<br>
 **Código da credencial**: `AVEx3Ib3TJgymLt07L2wj7VMLaL_`
 
 [Exibir Credencial ↪ XXX]()
 
+<a id="user-experience-design"></a>
 ## User Experience Design
 
-**Intituição**: Anhembi Morumbi Online<br>
+**Instituição**: Anhembi Morumbi Online<br>
 **Carga Horária**: 24h<br>
 **Emissão**: 29 de jun. de 2020<br>
 **Código da credencial**: `2288852_460`
 
 [Exibir Credencial ↪ XXX]()
 
+<a id="descubra-o-python"></a>
 ## Descubra o Python
 
-**Intituição**: LinkedIn Learning<br>
+**Instituição**: LinkedIn Learning<br>
 **Carga Horária**: 2h<br>
 **Emissão**: 28 de jun. de 2020<br>
 **Código da credencial**: `AbSBRxmaQTpSvzFm_IlgPpr1XeQh`
 
 [Exibir Credencial ↪ XXX]()
 
+<a id="fundamentos-programacao"></a>
 ## Fundamentos da Programação
 
-**Intituição**: LinkedIn Learning<br>
+**Instituição**: LinkedIn Learning<br>
 **Carga Horária**: 4h<br>
 **Emissão**: 26 de jun. de 2020<br>
 **Código da credencial**: `AWQUOXkIHEAXG1xZ6K5Bnpym3HtG`
 
 [Exibir Credencial ↪ XXX]()
 
+<a id="fundamentos-analise-dados"></a>
 ## Fundamentos de Análise de Dados
 
-**Intituição**: LinkedIn Learning<br>
+**Instituição**: LinkedIn Learning<br>
 **Carga Horária**: 2h<br>
 **Emissão**: 02 de jul. de 2020<br>
 **Código da credencial**: `AQe3NXQOySDw8maqpI6_FGaPWl74`
 
 [Exibir Credencial ↪ XXX]()
 
+<a id="marcas-pessoais"></a>
 ## Marcas Pessoais
 
-**Intituição**: Universidade Anhembi Morumbi<br>
+**Instituição**: Universidade Anhembi Morumbi<br>
 **Carga Horária**: 5h<br>
 **Emissão**: 20 de mar. de 2017<br>
 
 [Exibir Credencial ↪ XXX]()
 
+<a id="logica-programacao-bradesco"></a>
 ## Lógica de Programação
 
-**Intituição**: Fundação Bradesco<br>
+**Instituição**: Fundação Bradesco<br>
 **Carga Horária**: 37h<br>
 **Emissão**: 05 de ago. de 2016<br>
 **Código da credencial**: `463C71E7-DD86-4EFE-8A67-7D975A3E3F61`
 
 [Exibir Credencial ↪ XXX]()
 
+<a id="logica-programacao-senai"></a>
 ## Lógica de Programação
 
-**Intituição**: SENAI<br>
+**Instituição**: SENAI<br>
 **Carga Horária**: 14h<br>
 **Emissão**: 28 de jul. de 2016<br>
 **Código da credencial**: `70bce1c0-549c-11e6-8b71-118ae7434ed1`
 
 [Exibir Credencial ↪](https://eadsenaies.com.br/certificados-api/pdf.php?code=70bce1c0-549c-11e6-8b71-118ae7434ed1)
 
+<a id="design-thinking"></a>
 ## Design Thinking
 
-**Intituição**: Laureate Education, Inc.<br>
+**Instituição**: Laureate Education, Inc.<br>
 **Carga Horária**: 10h<br>
 **Emissão**: 25 de mar. de 2015<br>
 
+<a id="intro-computer-science"></a>
 ## Intro To Computer Science Course
 
-**Intituição**: CodeAI<br>
+**Instituição**: CodeAI<br>
 **Emissão**: jan. de 2015<br>
 
 [Exibir Credencial ↪ XXX]()
 
+<a id="geracao-ti"></a>
 ## Geração TI
 
 - O que é Service Desk - Conceitos e processos
@@ -375,25 +437,27 @@
 - Segurança da Informação
 - Processos de auditoria
 
-**Intituição**: TIVIT<br>
+**Instituição**: TIVIT<br>
 **Carga Horária**: 40h<br>
 **Emissão**: 17 de mar. de 2014<br>
 
 [Exibir Credencial ↪ XXX]()
 
+<a id="montagem-manutencao-computadores"></a>
 ## Montagem e Manutenção de Computadores
 
 - Hardware
 - Ferramentas de sistema
 - Redes
 
-**Intituição**: Microlins<br>
+**Instituição**: Microlins<br>
 **Carga Horária**: 72h<br>
 **Emissão**: 23 de set. de 2003<br>
 **Código da credencial**: `Nº216448`
 
 [Exibir Credencial ↪ XXX]()
 
+<a id="informatica-basica"></a>
 ## Informática Básica
 
 - Windows 98
@@ -404,16 +468,8 @@
 - Contabilidade
 - Internet 
 
-**Intituição**: Centro Nacional de Informática<br>
+**Instituição**: Centro Nacional de Informática<br>
 **Carga Horária**: 80h<br>
 **Emissão**: 20 de dez. 2003<br>
 
 [Exibir Credencial ↪ XXX]()
-
----
-
-
-**Intituição**: <br>
-**Carga Horária**: <br>
-**Emissão**: <br>
-**Código da credencial**: 
