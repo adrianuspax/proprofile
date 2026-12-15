@@ -6,6 +6,19 @@
 LinkedIn: [adrianospaz](https://www.linkedin.com/in/adrianospaz) | GitHub: [adrianuspax](https://github.com/adrianuspax)
 
 ---
+## Sumário
+- [PERFIL PROFISSIONAL](##perfil-profisional)
+- [COMPETÊNCIAS](##COMPETÊNCIAS)
+- [EXPERIÊNCIAS PROFISSIONAIS](##EXPERIÊNCIAS-PROFISSIONAIS)
+  - [Expers INC](###Expers-INC)
+  - [TIVIT](###Tivit)
+  - [Tellus LA](###Tellus-LA)
+  - [Atento Brasil](###Atento-Brasil)
+- [FORMAÇÃO ACADÊMICA](##FORMAÇÃO-ACADÊMICA)
+- [CURSOS COMPLEMENTARES](##CURSOS-COMPLEMENTARES)
+- [IDIOMAS](##IDIOMAS)
+- [DISPONIBILIDADE](##DISPONIBILIDADE)
+---
 
 ## PERFIL PROFISSIONAL
 
