@@ -15,10 +15,10 @@ Experiência internacional na Coreia do Sul. Conhecimentos em C# e Unity complem
 
 ## COMPETÊNCIAS
 
-- **Suporte técnico:** Field Services, atendimento presencial e remoto, triagem, diagnóstico, testes, resolução e escalonamento de chamados com profundo troubleshooting com atenção a processos, prazos, SLAs e indicadores de qualidade.
-- **Ambientes e infraestrutura:** Windows, Linux, redes TCP/IP, Microsoft Exchange, aplicações empresariais, softwares e hardware; Active Directory, ITSM e Citrix; Implementação, consultas e monitoramento de SQL/MySQL servers, APIs, VPN, Zabbix e Grafana; Servidores, cloud computing e virtual machine com Microsoft Azure, AWS e Google Cloud; Suites de aplicativos com Microsoft Office 365, Open Office e Google Workspace; Gestão de ativos de TI e controle de inventário.
-- **Automação e desenvolvimento:** scripts em CMD, PowerShell e Python; C#, versionamento de código com GitHub e boas práticas; Utilização de Inteligências Artificiais, agentes de IA e CLI.
-- **Relacionamento e capacitação:** análise de necessidades, boa comunicação escrita e verbal com usuários, instrutor e treinamentos com usuários e atendentes.
+- **Suporte técnico:** Field Services, atendimento presencial e remoto; Diagnóstico, testes, resolução e escalonamento de chamados com profundo troubleshooting, atenção a processos, prazos, SLAs e indicadores de qualidade; Gestão de ativos de TI e controle de inventário; Vivência em ITIL.
+- **Ambientes e infraestrutura:** Windows, Linux, redes TCP/IP, Microsoft Exchange, aplicações empresariais, softwares e hardware; Active Directory, ITSM, Jira e Citrix; Implementação, consultas e monitoramento de SQL/MySQL servers, APIs, VPN, Zabbix e Grafana; Servidores, cloud computing e virtual machine com Microsoft Azure, AWS e Google Cloud; Suites de aplicativos com Microsoft Office 365, Open Office e Google Workspace; Metodologias em Kanban e Scrum.
+- **Automação e desenvolvimento:** scripts em bash, cmd, PowerShell e Python; C#, versionamento de código com GitHub e boas práticas; Utilização de Inteligências Artificiais, agentes de IA e CLI.
+- **Relacionamento e capacitação:** Ótima capacidade analítica; Boa comunicação escrita e verbal com usuários, clientes e gestores; Capacidades instrutivas para elaborar e ministrar treinamentos.
 
 ## EXPERIÊNCIAS PROFISSIONAIS
 
@@ -26,9 +26,10 @@ Experiência internacional na Coreia do Sul. Conhecimentos em C# e Unity complem
 **C# / Unity Software Developer — Technical Lead**  
 nov 2020 – out 2026 | Coreia do Sul
 
-- Programação da interface e da lógica do VAPOR em Unity/C#, incluindo funcionalidades, interações e UI/UX de uma aplicação mobile em uso por clientes.
+- Programação da interface e da lógica do VAPOR em Unity/C#, incluindo funcionalidades, interações, UI/UX e versionamento de código de uma aplicação mobile em uso por clientes.
 - Otimização das aplicações no Unity e boas práticas em codificação em C# e versionamento de código, com foco em desempenho, organização, manutenabilidade e escalabilidade do projeto.
-- Coordenação da equipe Unity, com distribuição de tarefas, revisão de código e participação nas decisões de arquitetura e organização do código com documentação de processos e Logbook. Planejamento técnico e acompanhamento, contribuindo para definir funcionalidades, prioridades de tecnologias de software e hardware.
+- Coordenação da equipe Unity, com distribuição de tarefas, revisão de código e participação nas decisões de arquitetura e organização do código com documentação de processos e Logbook.
+- Planejamento e acompanhamento técnico com metodologias Kanban e/ou Scrum, contribuindo para definir funcionalidades, prioridades de tecnologias de software e hardware.
 - Implementação de UI/UX, conectando as necessidades do produto à lógica e interações do app.
 - Implementação e acompanhamento de monitoramento lançando mão de ferramentas, sistemas e cloud computing, Zabbix, Grafana, Docker, Servidores Linux, Microsoft Azure, AWS e Google Cloud, Virtual Machine e VPN corporativa.
 - Implementação e consultas SQL/MySQL Server e APIs em backend com Django, Flutter e React.
@@ -43,7 +44,7 @@ fev 2012 - nov 2020 | São Paulo, SP
 **Field Services** | jun 2016 - nov 2020
 - Prestação de suporte técnico a usuários e clientes internos e externos, com análise, diagnóstico, implementação e validação de soluções em redes, VPN, sistemas operacionais, aplicações corporativas, softwares e hardwares.
 - Gestão e acompanhamento de incidentes, requisições e mudanças, com atenção a processos, prazos, SLAs e indicadores de qualidade.
-- Suporte a Microsoft 365, Google Workspace, Active Directory e Exchange. Criação e execução de scripts em CMD e PowerShell para automatizar tarefas.
+- Suporte a Microsoft 365, Google Workspace, Active Directory e Exchange. Criação e execução de scripts em cmd, bash e/ou PowerShell para automatizar tarefas.
 - Gestão de ativos de TI e controle de inventário, incluindo registro, organização e rastreabilidade dos equipamentos.
 
 **Técnico de Suporte I** | out 2014 - jun 2016

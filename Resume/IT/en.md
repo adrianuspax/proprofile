@@ -15,10 +15,10 @@ International professional experience in South Korea. Knowledge of C# and Unity 
 
 ## SKILLS
 
-- **Technical support:** Field Services, onsite and remote support, triage, diagnosis, testing, resolution, and ticket escalation with in-depth troubleshooting and attention to processes, deadlines, SLAs, and quality indicators.
-- **Environments and infrastructure:** Windows, Linux, TCP/IP networks, Microsoft Exchange, enterprise applications, software, and hardware; Active Directory, ITSM, and Citrix; Implementation, querying, and monitoring of SQL/MySQL servers, APIs, VPN, Zabbix, and Grafana; Servers, cloud computing, and virtual machines with Microsoft Azure, AWS, and Google Cloud; Productivity suites including Microsoft Office 365, OpenOffice, and Google Workspace; IT asset management and inventory control.
-- **Automation and development:** CMD, PowerShell, and Python scripts; C#, code versioning with GitHub, and best practices; Use of Artificial Intelligence, AI agents, and CLI tools.
-- **Communication and training:** needs analysis, strong written and verbal communication with users, instruction, and training for users and support agents.
+- **Technical support:** Field Services, onsite and remote support; Diagnosis, testing, resolution, and ticket escalation with in-depth troubleshooting and attention to processes, deadlines, SLAs, and quality indicators; IT asset management and inventory control; Experience with ITIL.
+- **Environments and infrastructure:** Windows, Linux, TCP/IP networks, Microsoft Exchange, enterprise applications, software, and hardware; Active Directory, ITSM, Jira, and Citrix; Implementation, querying, and monitoring of SQL/MySQL servers, APIs, VPN, Zabbix, and Grafana; Servers, cloud computing, and virtual machines with Microsoft Azure, AWS, and Google Cloud; Productivity suites including Microsoft Office 365, OpenOffice, and Google Workspace; Kanban and Scrum methodologies.
+- **Automation and development:** Bash, CMD, PowerShell, and Python scripts; C#, code versioning with GitHub, and best practices; Use of Artificial Intelligence, AI agents, and CLI tools.
+- **Communication and training:** Strong analytical skills; Strong written and verbal communication with users, clients, and managers; Instructional skills to design and deliver training sessions.
 
 ## PROFESSIONAL EXPERIENCE
 
@@ -26,9 +26,10 @@ International professional experience in South Korea. Knowledge of C# and Unity 
 **C# / Unity Software Developer — Technical Lead**  
 Nov 2020 – Oct 2026 | South Korea
 
-- Developed VAPOR's interface and logic in Unity/C#, including features, interactions, and UI/UX for a mobile application used by clients.
+- Developed VAPOR's interface and logic in Unity/C#, including features, interactions, UI/UX, and code versioning for a mobile application used by clients.
 - Optimized Unity applications and applied C# coding best practices and version control, focusing on performance, organization, maintainability, and project scalability.
-- Coordinated the Unity team, distributing tasks, reviewing code, and participating in architecture and code-organization decisions with process documentation and Logbook. Technical planning and monitoring, helping define features and software and hardware technology priorities.
+- Coordinated the Unity team, distributing tasks, reviewing code, and participating in architecture and code-organization decisions with process documentation and Logbook.
+- Technical planning and tracking using Kanban and/or Scrum methodologies, helping define features and software and hardware technology priorities.
 - Implemented UI/UX, connecting product needs to the app's logic and interactions.
 - Implemented and managed monitoring using tools, systems, and cloud computing: Zabbix, Grafana, Docker, Linux Servers, Microsoft Azure, AWS, Google Cloud, Virtual Machines, and corporate VPN.
 - Implemented and queried SQL/MySQL Server and backend APIs with Django, Flutter, and React.
@@ -43,7 +44,7 @@ Feb 2012 - Nov 2020 | São Paulo, SP
 **Field Services** | Jun 2016 - Nov 2020
 - Provided technical support to internal and external users and clients, including analysis, diagnosis, implementation, and validation of solutions for networks, VPN, operating systems, corporate applications, software, and hardware.
 - Managed and tracked incidents, service requests, and changes, with attention to processes, deadlines, SLAs, and quality indicators.
-- Supported Microsoft 365, Google Workspace, Active Directory, and Exchange. Created and executed CMD and PowerShell scripts to automate tasks.
+- Supported Microsoft 365, Google Workspace, Active Directory, and Exchange. Created and executed CMD, Bash, and/or PowerShell scripts to automate tasks.
 - IT asset management and inventory control, including registration, organization, and equipment traceability.
 
 **Technical Support Technician I** | Oct 2014 - Jun 2016
