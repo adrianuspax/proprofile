@@ -26,7 +26,7 @@ Foco em desenvolvimento Unity/C# para jogos 2D e 3D e aplicações interativas, 
 ### Expers INC
 **C# / Unity Software Developer — Technical Lead**  
 nov 2020 - atual | Coreia do Sul
-
+```
 - Programação da interface e da lógica do VAPOR em Unity/C#, incluindo funcionalidades, interações e fluxos de navegação de uma aplicação mobile em uso por clientes.
 - Otimização de aplicações no Unity e aplicação de boas práticas de programação em C#, com foco em desempenho, organização, manutenção e escalabilidade do código.
 - Coordenação da equipe Unity, com distribuição de tarefas, revisão de código e participação nas decisões de arquitetura e organização do projeto.
@@ -39,7 +39,7 @@ nov 2020 - atual | Coreia do Sul
 - Implementação e acompanhamento de monitoramento lançando mão de ferramentas, sistemas e cloud computing, Zabbix, Grafana, Docker, Servidores Linux, Microsoft Azure, AWS e Google Cloud, Virtual Machine e VPN corporativa.
 - Implementação e consultas SQL/MySQL Server e APIs em backend com Django, Flutter e React.
 - Uso de IA na documentação, codificação, design, UI/UX e otimização de performance: ChatGPT/Codex, Gemini/Antigravity, Claude e GitHub Copilot.
-
+```
 **Projeto:** VAPOR, aplicativo de avaliação e acompanhamento físico com captura de movimento  
 [vapor.fit/PT-BR.html](https://vapor.fit/PT-BR.html)
 
