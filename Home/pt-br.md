@@ -1,5 +1,3 @@
-[voltar](../index.md)
-
 # Profissional Profile
 
 O intuito desta página é facilitar o acesso ao meu perfil profissional, assim como arquivos e demais informações que possam ser interessante para recrutadores.

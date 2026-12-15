@@ -1,5 +1,3 @@
-[back](../index.md)
-
 # Professional Profile
 
 The purpose of this page is to make it easier to access my professional profile, as well as files and other information that may be of interest to recruiters.
