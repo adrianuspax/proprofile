@@ -7,12 +7,29 @@ LinkedIn: [adrianospaz](https://www.linkedin.com/in/adrianospaz) | GitHub: [adri
 
 ---
 
+## Sumário
+
+- [PERFIL PROFISSIONAL](#perfil-profissional)
+- [COMPETÊNCIAS TÉCNICAS](#competencias-tecnicas)
+- [EXPERIÊNCIA PROFISSIONAL](#experiencia-profissional)
+  - [Expers INC](#expers-inc)
+  - [TIVIT](#tivit)
+  - [Tellus LA](#tellus-la)
+  - [Atento Brasil](#atento-brasil)
+- [FORMAÇÃO ACADÊMICA](#formacao-academica)
+- [CURSOS COMPLEMENTARES](#cursos-complementares)
+- [IDIOMAS](#idiomas)
+- [DISPONIBILIDADE](#disponibilidade)
+
+---
+
 ## PERFIL PROFISSIONAL
 
 Desenvolvedor Unity/C# com mais de cinco anos de experiência profissional em startup sul-coreana e formação em Design de Games e Mídia Digital. Responsável pela interface e pela lógica do VAPOR, aplicativo mobile publicado e utilizado por clientes. Vasta experiência em otimização no Unity e boas práticas de programação. Atuação em liderança técnica e produção de conteúdo visual e sonoro, incluindo modelagem, rig, animação, texturização e UI/UX. Vivência de sete anos na Coreia do Sul.
 
 Foco em desenvolvimento Unity/C# para jogos 2D e 3D e aplicações interativas, com interesse em projetos mobile, Web, PC e consoles, incluindo realidade aumentada e virtual.
 
+<a id="competencias-tecnicas"></a>
 ## COMPETÊNCIAS TÉCNICAS
 
 - **Programação e Unity:** Proficiência em C# e Programação Orientada a Objeto, conceitos SOLID e Design Patterns; User Interface e User Experience; Otimização com boas práticas em programação e configurações com o uso do Unity Profiling; Versionamento de código com Git e GitHub; Uso de Inteligências Artificiais com agentes e Command Line Interface.
@@ -21,6 +38,7 @@ Foco em desenvolvimento Unity/C# para jogos 2D e 3D e aplicações interativas, 
 - **Liderança técnica:** coordenação de equipe, revisão de código, decisões colaborativas de arquitetura, planejamento de desenvolvimento e gestão de projetos com documentação e logbook.
 - **Conhecimentos iniciais:** shaders para Unity e Blender, em desenvolvimento.
 
+<a id="experiencia-profissional"></a>
 ## EXPERIÊNCIA PROFISSIONAL
 
 ### Expers INC
@@ -60,6 +78,7 @@ Suporte aos assinantes UOL em modems, navegadores, e-mail, antivírus, backup on
 **Teleoperador** | abr 2010 - ago 2010  
 Atendimento a comerciantes sobre transações na rede Cielo, negociação de taxas e prazos e suporte ao uso de terminais de pagamento POS.
 
+<a id="formacao-academica"></a>
 ## FORMAÇÃO ACADÊMICA
 
 **Design de Games e Mídia Digital** | **Bacharelado**  

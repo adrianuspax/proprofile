@@ -6,18 +6,21 @@
 LinkedIn: [adrianospaz](https://www.linkedin.com/in/adrianospaz) | GitHub: [adrianuspax](https://github.com/adrianuspax)
 
 ---
+
 ## Sumário
-- [PERFIL PROFISSIONAL](##perfil-profisional)
-- [COMPETÊNCIAS](##COMPETÊNCIAS)
-- [EXPERIÊNCIAS PROFISSIONAIS](##EXPERIÊNCIAS-PROFISSIONAIS)
-  - [Expers INC](###Expers-INC)
-  - [TIVIT](###Tivit)
-  - [Tellus LA](###Tellus-LA)
-  - [Atento Brasil](###Atento-Brasil)
-- [FORMAÇÃO ACADÊMICA](##FORMAÇÃO-ACADÊMICA)
-- [CURSOS COMPLEMENTARES](##CURSOS-COMPLEMENTARES)
-- [IDIOMAS](##IDIOMAS)
-- [DISPONIBILIDADE](##DISPONIBILIDADE)
+
+- [PERFIL PROFISSIONAL](#perfil-profissional)
+- [COMPETÊNCIAS](#competencias)
+- [EXPERIÊNCIAS PROFISSIONAIS](#experiencias-profissionais)
+  - [Expers INC](#expers-inc)
+  - [TIVIT](#tivit)
+  - [Tellus LA](#tellus-la)
+  - [Atento Brasil](#atento-brasil)
+- [FORMAÇÃO ACADÊMICA](#formacao-academica)
+- [CURSOS COMPLEMENTARES](#cursos-complementares)
+- [IDIOMAS](#idiomas)
+- [DISPONIBILIDADE](#disponibilidade)
+
 ---
 
 ## PERFIL PROFISSIONAL
@@ -26,6 +29,7 @@ Profissional de TI com mais de 10 anos de experiência em suporte técnico e ate
 
 Experiência internacional na Coreia do Sul. Conhecimentos em C# e Unity complementam minha análise técnica e resolução de problemas.
 
+<a id="competencias"></a>
 ## COMPETÊNCIAS
 
 - **Suporte técnico:** Field Services, atendimento presencial e remoto; Diagnóstico, testes, resolução e escalonamento de chamados com profundo troubleshooting, atenção a processos, prazos, SLAs e indicadores de qualidade; Gestão de ativos de TI e controle de inventário; Vivência em ITIL.
@@ -33,6 +37,7 @@ Experiência internacional na Coreia do Sul. Conhecimentos em C# e Unity complem
 - **Automação e desenvolvimento:** scripts em bash, cmd, PowerShell e Python; C#, versionamento de código com GitHub e boas práticas; Utilização de Inteligências Artificiais, agentes de IA e CLI.
 - **Relacionamento e capacitação:** Ótima capacidade analítica; Boa comunicação escrita e verbal com usuários, clientes e gestores; Capacidades instrutivas para elaborar e ministrar treinamentos.
 
+<a id="experiencias-profissionais"></a>
 ## EXPERIÊNCIAS PROFISSIONAIS
 
 ### Expers INC
@@ -78,6 +83,7 @@ fev 2012 - nov 2020 | São Paulo, SP
 **Teleoperador** | abr 2010 - ago 2010  
 Atendimento a comerciantes sobre transações na rede Cielo, negociação de taxas e prazos e suporte ao uso de terminais de pagamento POS.
 
+<a id="formacao-academica"></a>
 ## FORMAÇÃO ACADÊMICA
 
 **Game Design** | **Bacharelado**  

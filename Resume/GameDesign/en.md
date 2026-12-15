@@ -7,6 +7,22 @@ LinkedIn: [adrianospaz](https://www.linkedin.com/in/adrianospaz) | GitHub: [adri
 
 ---
 
+## Table of Contents
+
+- [PROFESSIONAL PROFILE](#professional-profile)
+- [TECHNICAL SKILLS](#technical-skills)
+- [PROFESSIONAL EXPERIENCE](#professional-experience)
+  - [Expers INC](#expers-inc)
+  - [TIVIT](#tivit)
+  - [Tellus LA](#tellus-la)
+  - [Atento Brasil](#atento-brasil)
+- [EDUCATION](#education)
+- [ADDITIONAL COURSES](#additional-courses)
+- [LANGUAGES](#languages)
+- [AVAILABILITY](#availability)
+
+---
+
 ## PROFESSIONAL PROFILE
 
 Unity/C# developer with more than five years of professional experience at a South Korean startup and a degree in Game Design and Digital Media. Responsible for VAPOR's interface and logic, a published mobile application used by clients. Extensive experience in Unity optimization and programming best practices. Experience in technical leadership and the production of visual and audio content, including modeling, rigging, animation, texturing, and UI/UX. Seven years of experience in South Korea.

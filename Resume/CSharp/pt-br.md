@@ -7,6 +7,23 @@ LinkedIn: [adrianospaz](https://www.linkedin.com/in/adrianospaz) | GitHub: [adri
 
 ---
 
+## Sumário
+
+- [PERFIL PROFISSIONAL](#perfil-profissional)
+- [COMPETÊNCIAS](#competencias)
+- [EXPERIÊNCIA PROFISSIONAL](#experiencia-profissional)
+  - [Expers INC](#expers-inc)
+- [EXPERIÊNCIA ANTERIOR EM TI](#experiencia-anterior-em-ti)
+  - [TIVIT](#tivit)
+  - [Tellus LA](#tellus-la)
+  - [Atento Brasil](#atento-brasil)
+- [FORMAÇÃO ACADÊMICA](#formacao-academica)
+- [CURSOS COMPLEMENTARES](#cursos-complementares)
+- [IDIOMAS](#idiomas)
+- [DISPONIBILIDADE](#disponibilidade)
+
+---
+
 ## PERFIL PROFISSIONAL
 
 Sou desenvolvedor C# com mais de cinco anos de experiência profissional em Unity, atuando em aplicações mobile utilizadas por clientes, programação de interfaces e funcionalidades, otimização, revisão de código e organização técnica.
@@ -15,11 +32,13 @@ Busco direcionar essa base em C#, boas práticas e resolução de problemas para
 
 Portanto, busco uma oportunidade que me permita ingressar e evoluir nessa área, contribuindo desde o início com experiência em desenvolvimento. Estou comprometido em aprofundar meus conhecimentos em APIs, bancos de dados, arquitetura de software, testes e ambientes de produção.
 
+<a id="competencias"></a>
 ## COMPETÊNCIAS
 
 - **Desenvolvimento:** Proficiência em C# e POO, boas práticas, SOLID e Design Patterns; User Interface e User Experience; Noções em JSON, HTML, CSS, JavaScript, TypeScript, Dart e Python assim como em seus frameworks: React, Django e Flutter; Implementação e consultas SQL/MySQL Server, APIs; Servidores, cloud computing e virtual machine com Microsoft Azure, AWS e Google Cloud; Versionamento de código com Git e GitHub; Uso de IA com agentes e CLI.
 - **Liderança técnica:** coordenação de equipe, revisão de código, decisões colaborativas de arquitetura, planejamento de desenvolvimento e gestão de projetos com documentação e logbook.
 
+<a id="experiencia-profissional"></a>
 ## EXPERIÊNCIA PROFISSIONAL
 
 ### Expers INC
@@ -37,6 +56,7 @@ nov 2020 – out 2026 | Coreia do Sul
 **Projeto em produção:** VAPOR, aplicativo de avaliação física e acompanhamento de exercícios.  
 [vapor.fit](https://vapor.fit/?lang=pt)
 
+<a id="experiencia-anterior-em-ti"></a>
 ## EXPERIÊNCIA ANTERIOR EM TI
 
 ### TIVIT
@@ -60,6 +80,7 @@ fev 2012 - nov 2020 | São Paulo, SP
 **Teleoperador** | abr 2010 - ago 2010
 - Atendimento a comerciantes sobre transações na rede Cielo, negociação de taxas e prazos e suporte ao uso de terminais de pagamento POS.
 
+<a id="formacao-academica"></a>
 ## FORMAÇÃO ACADÊMICA
 
 **Game Design** | **Bacharelado**  

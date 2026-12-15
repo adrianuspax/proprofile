@@ -7,6 +7,23 @@ LinkedIn: [adrianospaz](https://www.linkedin.com/in/adrianospaz) | GitHub: [adri
 
 ---
 
+## Table of Contents
+
+- [PROFESSIONAL PROFILE](#professional-profile)
+- [SKILLS](#skills)
+- [PROFESSIONAL EXPERIENCE](#professional-experience)
+  - [Expers INC](#expers-inc)
+- [PREVIOUS IT EXPERIENCE](#previous-it-experience)
+  - [TIVIT](#tivit)
+  - [Tellus LA](#tellus-la)
+  - [Atento Brasil](#atento-brasil)
+- [EDUCATION](#education)
+- [ADDITIONAL COURSES](#additional-courses)
+- [LANGUAGES](#languages)
+- [AVAILABILITY](#availability)
+
+---
+
 ## PROFESSIONAL PROFILE
 
 I am a C# developer with more than five years of professional Unity experience, working on mobile applications used by clients, interface and feature development, optimization, code review, and technical organization.

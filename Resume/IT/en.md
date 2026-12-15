@@ -7,6 +7,22 @@ LinkedIn: [adrianospaz](https://www.linkedin.com/in/adrianospaz) | GitHub: [adri
 
 ---
 
+## Table of Contents
+
+- [PROFESSIONAL PROFILE](#professional-profile)
+- [SKILLS](#skills)
+- [PROFESSIONAL EXPERIENCE](#professional-experience)
+  - [Expers INC](#expers-inc)
+  - [TIVIT](#tivit)
+  - [Tellus LA](#tellus-la)
+  - [Atento Brasil](#atento-brasil)
+- [EDUCATION](#education)
+- [ADDITIONAL COURSES](#additional-courses)
+- [LANGUAGES](#languages)
+- [AVAILABILITY](#availability)
+
+---
+
 ## PROFESSIONAL PROFILE
 
 IT professional with over 10 years of experience in technical support and user assistance, including more than eight years at TIVIT. Experience in Field Services, Level 1 and Level 2 support, and diagnosis and resolution of incidents involving networks, operating systems, enterprise applications, software, and hardware.
