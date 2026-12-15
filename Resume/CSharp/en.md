@@ -35,7 +35,7 @@ Nov 2020 – Oct 2026 | South Korea
 - Used AI for documentation, coding, design, UI/UX, and performance optimization: ChatGPT/Codex, Gemini/Antigravity, Claude, and GitHub Copilot.
 
 **Production project:** VAPOR, a physical assessment and exercise-tracking application.  
-[vapor.fit/PT-BR.html](https://vapor.fit/PT-BR.html)
+[vapor.fit](https://vapor.fit/?lang=en)
 
 ## PREVIOUS IT EXPERIENCE
 

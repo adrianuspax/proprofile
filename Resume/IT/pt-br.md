@@ -36,7 +36,7 @@ nov 2020 – out 2026 | Coreia do Sul
 - Uso de IA na documentação, codificação, design, UI/UX e otimização de performance: ChatGPT/Codex, Gemini/Antigravity, Claude e GitHub Copilot.
 
 **Projeto:** VAPOR, aplicativo de avaliação e acompanhamento físico com captura de movimento  
-[vapor.fit](https://vapor.fit/PT-BR.html)
+[vapor.fit](https://vapor.fit/?lang=pt)
 
 ### TIVIT
 fev 2012 - nov 2020 | São Paulo, SP

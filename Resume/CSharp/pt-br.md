@@ -35,7 +35,7 @@ nov 2020 – out 2026 | Coreia do Sul
 - Uso de IA na documentação, codificação, design, UI/UX e otimização de performance: ChatGPT/Codex, Gemini/Antigravity, Claude e GitHub Copilot.
 
 **Projeto em produção:** VAPOR, aplicativo de avaliação física e acompanhamento de exercícios.  
-[vapor.fit/PT-BR.html](https://vapor.fit/PT-BR.html)
+[vapor.fit](https://vapor.fit/?lang=pt)
 
 ## EXPERIÊNCIA ANTERIOR EM TI
 
