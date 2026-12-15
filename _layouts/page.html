@@ -2,6 +2,16 @@
 layout: base
 ---
 <article class="post">
+  {%- unless page.url == "/" or page.url == "/index.html" -%}
+  <nav class="back-nav" style="margin-bottom: 1.5rem;">
+    {%- if page.url contains "pt-br" -%}
+      <a href="{{ '/' | relative_url }}" onclick="if (history.length > 1) { history.back(); return false; }">← Voltar</a>
+    {%- else -%}
+      <a href="{{ '/' | relative_url }}" onclick="if (history.length > 1) { history.back(); return false; }">← Back</a>
+    {%- endif -%}
+  </nav>
+  {%- endunless -%}
+
   <div class="post-content">
     {{ content }}
   </div>
