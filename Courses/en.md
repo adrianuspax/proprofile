@@ -361,7 +361,7 @@
 
 <div style="display: flex; justify-content: space-between;" markdown="1">
 
-[Show Credential ↪](https://www.udemy.com/certificate/UC-6f3e4cb1-5557-463c-89c8-6f48e75a0b34/)
+[Show Credential ↪](../certificates/Reconhecimento_de_Faces_e_Objetos_Python_Dlib.md)
 
 [Top ↑](#table-of-contents)
 
@@ -377,7 +377,7 @@
 
 <div style="display: flex; justify-content: space-between;" markdown="1">
 
-[Show Credential ↪](https://www.udemy.com/certificate/UC-4f16e8ce-34d7-424e-beb8-e8bf6496792f/)
+[Show Credential ↪](../certificates/Deteccao_de_Objetos_YOLO_OpenCV_Python.md)
 
 [Top ↑](#table-of-contents)
 
@@ -393,7 +393,7 @@
 
 <div style="display: flex; justify-content: space-between;" markdown="1">
 
-[Show Credential ↪](https://www.udemy.com/certificate/UC-285ec3d1-f0eb-44b3-8e7f-b1da8f6678dc/)
+[Show Credential ↪](../certificates/Rastreamento_de_Objetos_Python_OpenCV.md)
 
 [Top ↑](#table-of-contents)
 
@@ -568,7 +568,7 @@
 
 <div style="display: flex; justify-content: space-between;" markdown="1">
 
-[Show Credential ↪](https://eadsenaies.com.br/certificados-api/pdf.php?code=70bce1c0-549c-11e6-8b71-118ae7434ed1)
+[Show Credential ↪](../certificates/Logica_de_Programacao_SENAI.md)
 
 [Top ↑](#table-of-contents)
 
