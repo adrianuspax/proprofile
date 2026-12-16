@@ -304,7 +304,7 @@
 **Emissão**: 07 de jul. de 2020<br>
 **Código da credencial**: `AfB9izPmGS0QidZ2R5inE48BaKJT`
 
-[Exibir Credencial ↪](../assets/Docs/CertificadoDeConclusao_Fundamentos%20de%20Comunicacao.pdf)
+[Exibir Credencial ↪](../certificates/Fundamentos_de_Comunicação.md)
 
 <a id="fundamentos-gestao-projetos"></a>
 ## Fundamentos de Gestão de Projetos
