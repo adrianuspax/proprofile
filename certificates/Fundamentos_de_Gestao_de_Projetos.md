@@ -2,7 +2,7 @@
 
 ![Fundamentos de Gestão de Projetos](../assets/Docs/Certificates/Images/Fundamentos%20de%20Gestao%20de%20Projetos.png)
 
-> [online ↪](https://www.linkedin.com/learning/certificates/119a4a37cb545064706eb2ab6ba34d2b1c3bfdf0da123fe72d1a76836cf6f12d?trk=share_certificate)
+> <a href="https://www.linkedin.com/learning/certificates/119a4a37cb545064706eb2ab6ba34d2b1c3bfdf0da123fe72d1a76836cf6f12d?trk=share_certificate" target="_blank" rel="noopener noreferrer">online ↪</a>
 
 ---
 

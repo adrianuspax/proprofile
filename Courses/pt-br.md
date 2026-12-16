@@ -57,7 +57,7 @@
 
 <div style="display: flex; justify-content: space-between;" markdown="1">
 
-[Exibir Credencial ↪](https://cursos.alura.com.br/certificate/8d366652-668f-4f5c-aae5-1ada1a0e2ec2)
+[Exibir Credencial ↪](../certificates/Flutter_Widgets_Stateless_Stateful.md)
 
 [Subir ↑](#sumario)
 
@@ -79,7 +79,7 @@
 
 <div style="display: flex; justify-content: space-between;" markdown="1">
 
-[Exibir Credencial ↪](https://cursos.alura.com.br/certificate/c366e9b4-ef37-43f0-ad27-c38ed2ee25a5)
+[Exibir Credencial ↪](../certificates/Dart_Orientacao_a_Objetos.md)
 
 [Subir ↑](#sumario)
 
@@ -101,7 +101,7 @@
 
 <div style="display: flex; justify-content: space-between;" markdown="1">
 
-[Exibir Credencial ↪](https://cursos.alura.com.br/certificate/aa7a6dd4-7514-482f-84f5-c0dead0b6821)
+[Exibir Credencial ↪](../certificates/Dart_Variaveis_e_Listas.md)
 
 [Subir ↑](#sumario)
 
@@ -127,7 +127,7 @@
 
 <div style="display: flex; justify-content: space-between;" markdown="1">
 
-[Exibir Credencial ↪](https://cursos.alura.com.br/degree/certificate/068253da-9e24-4797-b904-0921b7c8ff3c)
+[Exibir Credencial ↪](../certificates/Formacao_CSharp_Orientacao_a_Objetos.md)
 
 [Subir ↑](#sumario)
 
@@ -149,7 +149,7 @@
 
 <div style="display: flex; justify-content: space-between;" markdown="1">
 
-[Exibir Credencial ↪](https://cursos.alura.com.br/certificate/0718a1ac-32a2-4019-98c6-65abc5a94640)
+[Exibir Credencial ↪](../certificates/CSharp_Parte_9_IO_Streams.md)
 
 [Subir ↑](#sumario)
 
@@ -172,7 +172,7 @@
 
 <div style="display: flex; justify-content: space-between;" markdown="1">
 
-[Exibir Credencial ↪](https://cursos.alura.com.br/certificate/92164440-df30-428c-ab82-656942db0743)
+[Exibir Credencial ↪](../certificates/CSharp_Parte_8_List_Lambda_Linq.md)
 
 [Subir ↑](#sumario)
 
@@ -194,7 +194,7 @@
 
 <div style="display: flex; justify-content: space-between;" markdown="1">
 
-[Exibir Credencial ↪](https://cursos.alura.com.br/certificate/fad987cd-0cc8-4b84-a367-739ae8b8894d)
+[Exibir Credencial ↪](../certificates/CSharp_Parte_7_Array_Genericos.md)
 
 [Subir ↑](#sumario)
 
@@ -216,7 +216,7 @@
 
 <div style="display: flex; justify-content: space-between;" markdown="1">
 
-[Exibir Credencial ↪](https://cursos.alura.com.br/certificate/a0ecd28a-3380-457b-8676-38c7e5c47066)
+[Exibir Credencial ↪](../certificates/CSharp_Parte_6_Strings_Regex_Object.md)
 
 [Subir ↑](#sumario)
 
@@ -238,7 +238,7 @@
 
 <div style="display: flex; justify-content: space-between;" markdown="1">
 
-[Exibir Credencial ↪](https://cursos.alura.com.br/certificate/111eba35-1581-4572-9570-27321f84ee96)
+[Exibir Credencial ↪](../certificates/CSharp_Parte_5_DLLs_NuGet.md)
 
 [Subir ↑](#sumario)
 
@@ -261,7 +261,7 @@
 
 <div style="display: flex; justify-content: space-between;" markdown="1">
 
-[Exibir Credencial ↪](https://cursos.alura.com.br/certificate/8fd0ecd2-9da1-4d1a-b32e-07133e56522c)
+[Exibir Credencial ↪](../certificates/CSharp_Parte_4_Excecoes.md)
 
 [Subir ↑](#sumario)
 
@@ -283,7 +283,7 @@
 
 <div style="display: flex; justify-content: space-between;" markdown="1">
 
-[Exibir Credencial ↪](https://cursos.alura.com.br/certificate/535ee6f8-92c9-4e33-8f69-170386802716)
+[Exibir Credencial ↪](../certificates/CSharp_Parte_3_Heranca_e_Interface.md)
 
 [Subir ↑](#sumario)
 
@@ -306,7 +306,7 @@
 
 <div style="display: flex; justify-content: space-between;" markdown="1">
 
-[Exibir Credencial ↪](https://cursos.alura.com.br/certificate/b505c0e0-e9ef-45bf-9f32-d98bbbaf796d)
+[Exibir Credencial ↪](../certificates/CSharp_Parte_2_Orientacao_a_Objetos.md)
 
 [Subir ↑](#sumario)
 
@@ -329,7 +329,7 @@
 
 <div style="display: flex; justify-content: space-between;" markdown="1">
 
-[Exibir Credencial ↪](https://cursos.alura.com.br/certificate/68cbdaf6-1ba6-4053-9ab1-de5752b482a4)
+[Exibir Credencial ↪](../certificates/CSharp_Parte_1_Primeiros_Passos.md)
 
 [Subir ↑](#sumario)
 
