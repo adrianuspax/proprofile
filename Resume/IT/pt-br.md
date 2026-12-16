@@ -96,10 +96,10 @@ Universidade Federal do Pará | 2006 - 2009 | Três anos cursados, não concluí
 
 ## CURSOS COMPLEMENTARES
 
-- Formação C# e orientação a objetos
-- Python
-- Manutenção de Hardware
-- ITSM (TSC), Citrix, segurança da informação, redes, servidores e processos de auditoria
+- [Formação C# e orientação a objetos](../../certificates/Formacao_CSharp_Orientacao_a_Objetos.md)
+- [Python para ciência de dados](../../certificates/Python_para_Ciencia_de_Dados.md)
+- [ITSM (TSC), Citrix, segurança da informação, redes, servidores e processos de auditoria](../../certificates/Geracao_TI.md)
+- [Manutenção de Hardware](../../certificates/Montagem_e_Manutencao_de_Computadores.md)
 
 > Para acessar a lista completa de credenciais de meus cursos complementares clique [aqui](../../Courses/pt-br.md).
 

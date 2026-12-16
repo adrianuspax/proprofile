@@ -89,10 +89,10 @@ Universidade Federal do Pará | 2006 - 2009 | Three years completed, degree not 
 
 ## ADDITIONAL COURSES
 
-- C# and Object-Oriented Programming Training
-- Flutter: Widgets, Stateless, Stateful, Images, and Animations
-- Python for Data Science Essential Training
-- JavaScript Essential Training
+- [C# and Object-Oriented Programming Training](../../certificates/Formacao_CSharp_Orientacao_a_Objetos.md)
+- [Flutter: Widgets, Stateless, Stateful, Images, and Animations](../../certificates/Flutter_Widgets_Stateless_Stateful.md)
+- [Python for Data Science Essential Training](../../certificates/Python_para_Ciencia_de_Dados.md)
+- [JavaScript Essential Training](../../certificates/JavaScript_Formacao_Basica.md)
 
 > To access the complete list of credentials for my additional courses, click [here](../../Courses/en.md).
 

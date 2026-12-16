@@ -91,9 +91,9 @@ Universidade Federal do Pará | 2006 - 2009 | Três anos cursados, não concluí
 
 ## CURSOS COMPLEMENTARES
 
-- Formação C# e programação orientada a objetos
-- User Experience Design
-- Design Thinking.
+- [Formação C# e programação orientada a objetos](../../certificates/Formacao_CSharp_Orientacao_a_Objetos.md)
+- [User Experience Design](../../certificates/User_Experience_Design.md)
+- [Design Thinking](../../certificates/Design_Thinking.md)
 
 > Para acessar a lista completa de credenciais de meus cursos complementares clique [aqui](../../Courses/pt-br.md).
 

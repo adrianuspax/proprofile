@@ -93,10 +93,10 @@ Universidade Federal do Pará | 2006 - 2009 | Three years completed, degree not 
 
 ## ADDITIONAL COURSES
 
-- C# and Object-Oriented Programming Training
-- Python
-- Hardware Maintenance
-- ITSM (TSC), Citrix, Information Security, Networks, Servers, and Audit Processes
+- [C# and Object-Oriented Programming Training](../../certificates/Formacao_CSharp_Orientacao_a_Objetos.md)
+- [Python for Data Science](../../certificates/Python_para_Ciencia_de_Dados.md)
+- [ITSM (TSC), Citrix, Information Security, Networks, Servers, and Audit Processes](../../certificates/Geracao_TI.md)
+- [Hardware Maintenance](../../certificates/Montagem_e_Manutencao_de_Computadores.md)
 
 > To access the complete list of credentials for my additional courses, click [here](../../Courses/en.md).
 

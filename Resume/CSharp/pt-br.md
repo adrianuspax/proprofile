@@ -93,10 +93,10 @@ Universidade Federal do Pará | 2006 - 2009 | Três anos cursados, não concluí
 
 ## CURSOS COMPLEMENTARES
 
-- Formação C# e programação orientada a objetos
-- Flutter: Widgets, Stateless, Stateful, Imagens e Animações
-- Python para Ciência de Dados: Formação Básica
-- JavaScript: Formação Básica
+- [Formação C# e programação orientada a objetos](../../certificates/Formacao_CSharp_Orientacao_a_Objetos.md)
+- [Flutter: Widgets, Stateless, Stateful, Imagens e Animações](../../certificates/Flutter_Widgets_Stateless_Stateful.md)
+- [Python para Ciência de Dados: Formação Básica](../../certificates/Python_para_Ciencia_de_Dados.md)
+- [JavaScript: Formação Básica](../../certificates/JavaScript_Formacao_Basica.md)
 
 > Para acessar a lista completa de credenciais de meus cursos complementares clique [aqui](../../Courses/pt-br.md).
 

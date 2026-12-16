@@ -88,9 +88,9 @@ Universidade Federal do Pará | 2006 - 2009 | Three years completed, degree not 
 
 ## ADDITIONAL COURSES
 
-- C# and Object-Oriented Programming Training
-- User Experience Design
-- Design Thinking
+- [C# and Object-Oriented Programming Training](../../certificates/Formacao_CSharp_Orientacao_a_Objetos.md)
+- [User Experience Design](../../certificates/User_Experience_Design.md)
+- [Design Thinking](../../certificates/Design_Thinking.md)
 
 > To access the complete list of credentials for my additional courses, click [here](../../Courses/en.md).
 
