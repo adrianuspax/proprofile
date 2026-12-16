@@ -8,4 +8,4 @@
 
 ---
 
-<a href="../assets/Docs/Certificates/Originals/C%23%20parte%201_%20primeiros%20passos.pdf" download style="display: inline-block; padding: 8px 16px; background-color: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">Download</a>
+<a href="../assets/Docs/Certificates/Originals/C%23%20parte%201_%20primeiros%20passos.pdf" download class="btn-download">Download</a>

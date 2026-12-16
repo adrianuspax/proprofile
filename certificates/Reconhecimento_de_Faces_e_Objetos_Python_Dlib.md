@@ -6,4 +6,4 @@
 
 ---
 
-<a href="../assets/Docs/Certificates/Originals/Certificado%20Reconhecimento%20de%20Faces%20e%20de%20Objeto%20com%20Python%20e%20Dlib.pdf" download style="display: inline-block; padding: 8px 16px; background-color: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">Download</a>
+<a href="../assets/Docs/Certificates/Originals/Certificado%20Reconhecimento%20de%20Faces%20e%20de%20Objeto%20com%20Python%20e%20Dlib.pdf" download class="btn-download">Download</a>

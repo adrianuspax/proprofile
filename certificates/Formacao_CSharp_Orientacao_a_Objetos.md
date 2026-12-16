@@ -8,4 +8,4 @@
 
 ---
 
-<a href="../assets/Docs/Certificates/Originals/Forma%C3%A7%C3%A3o%20em%20C%23%20e%20orienta%C3%A7%C3%A3o%20a%20objetos.pdf" download style="display: inline-block; padding: 8px 16px; background-color: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">Download</a>
+<a href="../assets/Docs/Certificates/Originals/Forma%C3%A7%C3%A3o%20em%20C%23%20e%20orienta%C3%A7%C3%A3o%20a%20objetos.pdf" download class="btn-download">Download</a>

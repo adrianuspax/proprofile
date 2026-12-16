@@ -8,4 +8,4 @@
 
 ---
 
-<a href="../assets/Docs/Certificates/Originals/C%23%20parte%208_%20List%2C%20lambda%2C%20linq.pdf" download style="display: inline-block; padding: 8px 16px; background-color: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">Download</a>
+<a href="../assets/Docs/Certificates/Originals/C%23%20parte%208_%20List%2C%20lambda%2C%20linq.pdf" download class="btn-download">Download</a>

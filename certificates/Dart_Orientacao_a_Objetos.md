@@ -8,4 +8,4 @@
 
 ---
 
-<a href="../assets/Docs/Certificates/Originals/Curso%20Dart_%20entendendo%20a%20Orienta%C3%A7%C3%A3o%20a%20Objetos.pdf" download style="display: inline-block; padding: 8px 16px; background-color: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">Download</a>
+<a href="../assets/Docs/Certificates/Originals/Curso%20Dart_%20entendendo%20a%20Orienta%C3%A7%C3%A3o%20a%20Objetos.pdf" download class="btn-download">Download</a>

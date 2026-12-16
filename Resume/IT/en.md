@@ -109,4 +109,4 @@ Available for recruitment processes. Interested in on-site work in São Paulo, h
 
 ---
 
-<a href="../../assets/Resumes/PDF/IT/Adriano_Paz_Resume_26ITEN.pdf" download style="display: inline-block; padding: 8px 16px; background-color: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">Download</a>
+<a href="../../assets/Resumes/PDF/IT/Adriano_Paz_Resume_26ITEN.pdf" download class="btn-download">Download</a>

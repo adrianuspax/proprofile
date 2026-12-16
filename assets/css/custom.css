@@ -1,0 +1,16 @@
+.btn-download,
+.btn-download:visited {
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: #2563eb;
+  color: #ffffff !important;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.btn-download:hover {
+  background-color: #1d4ed8;
+  text-decoration: none;
+}

@@ -8,4 +8,4 @@
 
 ---
 
-<a href="../assets/Docs/Certificates/Originals/C%23%20Parte%209_%20entrada%20e%20sa%C3%ADda%20%28I_O%29%20com%20streams.pdf" download style="display: inline-block; padding: 8px 16px; background-color: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">Download</a>
+<a href="../assets/Docs/Certificates/Originals/C%23%20Parte%209_%20entrada%20e%20sa%C3%ADda%20%28I_O%29%20com%20streams.pdf" download class="btn-download">Download</a>

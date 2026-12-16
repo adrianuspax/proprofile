@@ -8,4 +8,4 @@
 
 ---
 
-<a href="../assets/Docs/Certificates/Originals/C%23%20parte%206_%20Strings%2C%20express%C3%B5es%20regulares%20e%20a%20classe%20Object.pdf" download style="display: inline-block; padding: 8px 16px; background-color: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">Download</a>
+<a href="../assets/Docs/Certificates/Originals/C%23%20parte%206_%20Strings%2C%20express%C3%B5es%20regulares%20e%20a%20classe%20Object.pdf" download class="btn-download">Download</a>

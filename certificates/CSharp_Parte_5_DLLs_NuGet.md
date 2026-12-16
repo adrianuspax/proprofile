@@ -8,4 +8,4 @@
 
 ---
 
-<a href="../assets/Docs/Certificates/Originals/C%23%20parte%205_%20bibliotecas%20DLLs%2C%20documenta%C3%A7%C3%A3o%20e%20usando%20o%20NuGet.pdf" download style="display: inline-block; padding: 8px 16px; background-color: #2563eb; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600;">Download</a>
+<a href="../assets/Docs/Certificates/Originals/C%23%20parte%205_%20bibliotecas%20DLLs%2C%20documenta%C3%A7%C3%A3o%20e%20usando%20o%20NuGet.pdf" download class="btn-download">Download</a>
