@@ -86,6 +86,8 @@ fev 2012 - nov 2020 | São Paulo, SP
 **Game Design** | **Bacharelado**  
 Universidade Anhembi Morumbi | 2014 - 2019 | Concluído
 
+> Para o acesso ao diploma, clique [aqui](../../certificates/Game_Design.md)
+
 **Física** | **Bacharelado e licenciatura**  
 Universidade Federal do Pará | 2006 - 2009 | Três anos cursados, não concluído
 

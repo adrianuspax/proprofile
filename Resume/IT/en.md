@@ -86,6 +86,8 @@ Assisted merchants with transactions on the Cielo network, negotiated fees and t
 **Game Design** | **Bachelor's Degree**  
 Universidade Anhembi Morumbi | 2014 - 2019 | Completed
 
+> To access the diploma, click [here](../../certificates/Game_Design.md)
+
 **Physics** | **Bachelor's and Teaching Licensure**  
 Universidade Federal do Pará | 2006 - 2009 | Three years completed, degree not completed
 
