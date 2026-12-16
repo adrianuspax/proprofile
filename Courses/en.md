@@ -264,7 +264,7 @@
 **Issued**: Dec 17, 2020<br>
 **Credential ID**: `ARgE7p35D-l9QE9PN386H571Z3s4`
 
-[Show Credential ↪ XXX]()
+[Show Credential ↪](../certificates/Python_para_Ciencia_de_Dados.md)
 
 <a id="face-object-recognition-dlib"></a>
 ## Face and Object Recognition with Python and Dlib
@@ -304,7 +304,7 @@
 **Issued**: Jul 7, 2020<br>
 **Credential ID**: `AfB9izPmGS0QidZ2R5inE48BaKJT`
 
-[Show Credential ↪ XXX]()
+[Show Credential ↪](../certificates/Fundamentos_de_Comunicação.md)
 
 <a id="project-management-foundations"></a>
 ## Project Management Foundations
@@ -314,7 +314,7 @@
 **Issued**: Jul 7, 2020<br>
 **Credential ID**: `AdwEugjdwVtkhS3SOCnRUDcPTWAG`
 
-[Show Credential ↪ XXX]()
+[Show Credential ↪](../certificates/Fundamentos_de_Gestao_de_Projetos.md)
 
 <a id="html-essential-training"></a>
 ## HTML Essential Training
@@ -324,7 +324,7 @@
 **Issued**: Jul 5, 2020<br>
 **Credential ID**: `Ad0bIKqwvm97waoxiLdSeSNW8Tpn`
 
-[Show Credential ↪ XXX]()
+[Show Credential ↪](../certificates/HTML_Formacao_Basica.md)
 
 <a id="javascript-essential-training"></a>
 ## JavaScript Essential Training
@@ -334,7 +334,7 @@
 **Issued**: Jun 29, 2020<br>
 **Credential ID**: `AVEx3Ib3TJgymLt07L2wj7VMLaL_`
 
-[Show Credential ↪ XXX]()
+[Show Credential ↪](../certificates/JavaScript_Formacao_Basica.md)
 
 <a id="user-experience-design"></a>
 ## User Experience Design
@@ -344,7 +344,7 @@
 **Issued**: Jun 29, 2020<br>
 **Credential ID**: `2288852_460`
 
-[Show Credential ↪ XXX]()
+[Show Credential ↪](../certificates/User_Experience_Design.md)
 
 <a id="learning-python"></a>
 ## Learning Python
@@ -354,7 +354,7 @@
 **Issued**: Jun 28, 2020<br>
 **Credential ID**: `AbSBRxmaQTpSvzFm_IlgPpr1XeQh`
 
-[Show Credential ↪ XXX]()
+[Show Credential ↪](../certificates/Descubra_o_Python.md)
 
 <a id="programming-foundations"></a>
 ## Programming Foundations: Fundamentals
@@ -364,7 +364,7 @@
 **Issued**: Jun 26, 2020<br>
 **Credential ID**: `AWQUOXkIHEAXG1xZ6K5Bnpym3HtG`
 
-[Show Credential ↪ XXX]()
+[Show Credential ↪](../certificates/Fundamentos_da_Programacao.md)
 
 <a id="data-analytics-foundations"></a>
 ## Data Analytics Foundations
@@ -374,7 +374,7 @@
 **Issued**: Jul 2, 2020<br>
 **Credential ID**: `AQe3NXQOySDw8maqpI6_FGaPWl74`
 
-[Show Credential ↪ XXX]()
+[Show Credential ↪](../certificates/Fundamentos_de_Analise_de_Dados.md)
 
 <a id="personal-branding"></a>
 ## Personal Branding
@@ -383,7 +383,7 @@
 **Duration**: 5h<br>
 **Issued**: Mar 20, 2017<br>
 
-[Show Credential ↪ XXX]()
+[Show Credential ↪](../certificates/Marcas_Pessoais.md)
 
 <a id="programming-logic-bradesco"></a>
 ## Programming Logic
@@ -393,7 +393,7 @@
 **Issued**: Aug 5, 2016<br>
 **Credential ID**: `463C71E7-DD86-4EFE-8A67-7D975A3E3F61`
 
-[Show Credential ↪ XXX]()
+[Show Credential ↪](../certificates/Logica_de_Programacao_Bradesco.md)
 
 <a id="programming-logic-senai"></a>
 ## Programming Logic
@@ -412,13 +412,15 @@
 **Duration**: 10h<br>
 **Issued**: Mar 25, 2015<br>
 
+[Show Credential ↪](../certificates/Design_Thinking.md)
+
 <a id="intro-computer-science"></a>
 ## Intro To Computer Science Course
 
 **Institution**: CodeAI<br>
 **Issued**: Jan 2015<br>
 
-[Show Credential ↪ XXX]()
+[Show Credential ↪](../certificates/Intro_To_Computer_Science.md)
 
 <a id="geracao-ti"></a>
 ## Geração TI
@@ -441,7 +443,7 @@
 **Duration**: 40h<br>
 **Issued**: Mar 17, 2014<br>
 
-[Show Credential ↪ XXX]()
+[Show Credential ↪](../certificates/Geracao_TI.md)
 
 <a id="computer-assembly-maintenance"></a>
 ## Computer Assembly and Maintenance
@@ -455,7 +457,7 @@
 **Issued**: Sep 23, 2003<br>
 **Credential ID**: `Nº216448`
 
-[Show Credential ↪ XXX]()
+[Show Credential ↪](../certificates/Montagem_e_Manutencao_de_Computadores.md)
 
 <a id="basic-computing"></a>
 ## Basic Computing
@@ -472,4 +474,4 @@
 **Duration**: 80h<br>
 **Issued**: Dec 20, 2003<br>
 
-[Show Credential ↪ XXX]()
+[Show Credential ↪](../certificates/Informatica_Basica.md)

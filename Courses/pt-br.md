@@ -264,7 +264,7 @@
 **Emissão**: 17 de dez. de 2020<br>
 **Código da credencial**: `ARgE7p35D-l9QE9PN386H571Z3s4`
 
-[Exibir Credencial ↪ XXX]()
+[Exibir Credencial ↪](../certificates/Python_para_Ciencia_de_Dados.md)
 
 <a id="reconhecimento-faces-dlib"></a>
 ## Reconhecimento de Faces e de Objeto com Python e Dlib
@@ -314,7 +314,7 @@
 **Emissão**: 07 de jul. de 2020<br>
 **Código da credencial**: `AdwEugjdwVtkhS3SOCnRUDcPTWAG`
 
-[Exibir Credencial ↪ XXX]()
+[Exibir Credencial ↪](../certificates/Fundamentos_de_Gestao_de_Projetos.md)
 
 <a id="html-formacao-basica"></a>
 ## HTML: Formação Básica
@@ -324,7 +324,7 @@
 **Emissão**: 05 de jul. de 2020<br>
 **Código da credencial**: `Ad0bIKqwvm97waoxiLdSeSNW8Tpn`
 
-[Exibir Credencial ↪ XXX]()
+[Exibir Credencial ↪](../certificates/HTML_Formacao_Basica.md)
 
 <a id="javascript-formacao-basica"></a>
 ## JavaScript: Formação Básica
@@ -334,7 +334,7 @@
 **Emissão**: 29 de jun. de 2020<br>
 **Código da credencial**: `AVEx3Ib3TJgymLt07L2wj7VMLaL_`
 
-[Exibir Credencial ↪ XXX]()
+[Exibir Credencial ↪](../certificates/JavaScript_Formacao_Basica.md)
 
 <a id="user-experience-design"></a>
 ## User Experience Design
@@ -344,7 +344,7 @@
 **Emissão**: 29 de jun. de 2020<br>
 **Código da credencial**: `2288852_460`
 
-[Exibir Credencial ↪ XXX]()
+[Exibir Credencial ↪](../certificates/User_Experience_Design.md)
 
 <a id="descubra-o-python"></a>
 ## Descubra o Python
@@ -354,7 +354,7 @@
 **Emissão**: 28 de jun. de 2020<br>
 **Código da credencial**: `AbSBRxmaQTpSvzFm_IlgPpr1XeQh`
 
-[Exibir Credencial ↪ XXX]()
+[Exibir Credencial ↪](../certificates/Descubra_o_Python.md)
 
 <a id="fundamentos-programacao"></a>
 ## Fundamentos da Programação
@@ -364,7 +364,7 @@
 **Emissão**: 26 de jun. de 2020<br>
 **Código da credencial**: `AWQUOXkIHEAXG1xZ6K5Bnpym3HtG`
 
-[Exibir Credencial ↪ XXX]()
+[Exibir Credencial ↪](../certificates/Fundamentos_da_Programacao.md)
 
 <a id="fundamentos-analise-dados"></a>
 ## Fundamentos de Análise de Dados
@@ -374,7 +374,7 @@
 **Emissão**: 02 de jul. de 2020<br>
 **Código da credencial**: `AQe3NXQOySDw8maqpI6_FGaPWl74`
 
-[Exibir Credencial ↪ XXX]()
+[Exibir Credencial ↪](../certificates/Fundamentos_de_Analise_de_Dados.md)
 
 <a id="marcas-pessoais"></a>
 ## Marcas Pessoais
@@ -383,7 +383,7 @@
 **Carga Horária**: 5h<br>
 **Emissão**: 20 de mar. de 2017<br>
 
-[Exibir Credencial ↪ XXX]()
+[Exibir Credencial ↪](../certificates/Marcas_Pessoais.md)
 
 <a id="logica-programacao-bradesco"></a>
 ## Lógica de Programação
@@ -393,7 +393,7 @@
 **Emissão**: 05 de ago. de 2016<br>
 **Código da credencial**: `463C71E7-DD86-4EFE-8A67-7D975A3E3F61`
 
-[Exibir Credencial ↪ XXX]()
+[Exibir Credencial ↪](../certificates/Logica_de_Programacao_Bradesco.md)
 
 <a id="logica-programacao-senai"></a>
 ## Lógica de Programação
@@ -412,13 +412,15 @@
 **Carga Horária**: 10h<br>
 **Emissão**: 25 de mar. de 2015<br>
 
+[Exibir Credencial ↪](../certificates/Design_Thinking.md)
+
 <a id="intro-computer-science"></a>
 ## Intro To Computer Science Course
 
 **Instituição**: CodeAI<br>
 **Emissão**: jan. de 2015<br>
 
-[Exibir Credencial ↪ XXX]()
+[Exibir Credencial ↪](../certificates/Intro_To_Computer_Science.md)
 
 <a id="geracao-ti"></a>
 ## Geração TI
@@ -441,7 +443,7 @@
 **Carga Horária**: 40h<br>
 **Emissão**: 17 de mar. de 2014<br>
 
-[Exibir Credencial ↪ XXX]()
+[Exibir Credencial ↪](../certificates/Geracao_TI.md)
 
 <a id="montagem-manutencao-computadores"></a>
 ## Montagem e Manutenção de Computadores
@@ -455,7 +457,7 @@
 **Emissão**: 23 de set. de 2003<br>
 **Código da credencial**: `Nº216448`
 
-[Exibir Credencial ↪ XXX]()
+[Exibir Credencial ↪](../certificates/Montagem_e_Manutencao_de_Computadores.md)
 
 <a id="informatica-basica"></a>
 ## Informática Básica
@@ -472,4 +474,4 @@
 **Carga Horária**: 80h<br>
 **Emissão**: 20 de dez. 2003<br>
 
-[Exibir Credencial ↪ XXX]()
+[Exibir Credencial ↪](../certificates/Informatica_Basica.md)
