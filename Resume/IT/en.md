@@ -96,6 +96,8 @@ Universidade Federal do Pará | 2006 - 2009 | Three years completed, degree not 
 - Hardware Maintenance
 - ITSM (TSC), Citrix, Information Security, Networks, Servers, and Audit Processes
 
+> To access the complete list of credentials for my additional courses, click [here](../../Courses/en.md).
+
 ## LANGUAGES
 
 - Intermediate English: technical reading, writing, and communication

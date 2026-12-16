@@ -99,7 +99,7 @@ Universidade Federal do Pará | 2006 - 2009 | Três anos cursados, não concluí
 - Manutenção de Hardware
 - ITSM (TSC), Citrix, segurança da informação, redes, servidores e processos de auditoria
 
-> Para acessar a lista completa de credenciais clique [aqui](../../Courses/pt-br.md).
+> Para acessar a lista completa de credenciais de meus cursos complementares clique [aqui](../../Courses/pt-br.md).
 
 ## IDIOMAS
 

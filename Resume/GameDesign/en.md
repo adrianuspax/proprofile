@@ -90,6 +90,8 @@ Universidade Federal do Pará | 2006 - 2009 | Three years completed, degree not 
 - User Experience Design
 - Design Thinking
 
+> To access the complete list of credentials for my additional courses, click [here](../../Courses/en.md).
+
 ## LANGUAGES
 
 - Intermediate English: technical reading, writing, and communication

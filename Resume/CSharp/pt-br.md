@@ -96,6 +96,8 @@ Universidade Federal do Pará | 2006 - 2009 | Três anos cursados, não concluí
 - Python para Ciência de Dados: Formação Básica
 - JavaScript: Formação Básica
 
+> Para acessar a lista completa de credenciais de meus cursos complementares clique [aqui](../../Courses/pt-br.md).
+
 ## IDIOMAS
 
 - Inglês intermediário: leitura técnica, escrita e comunicação
