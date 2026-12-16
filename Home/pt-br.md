@@ -1,12 +1,12 @@
-# Profissional Profile
+# Perfil Profissional
 
-O intuito desta página é facilitar o acesso ao meu perfil profissional, assim como arquivos e demais informações que possam ser interessante para recrutadores.
+O intuito desta página é facilitar o acesso ao meu perfil profissional, assim como arquivos e demais informações que possam ser interessantes para recrutadores.
 
 # Curriculum Vitae
 
 Aqui você terá acesso aos meus currículos.
 
-> Como o meu perfil profisional é multifacetado, obviamente, possuo currículos - no plural! - cada um com as suas especificações destacadas que são voltadas as áreas em que convergem, portanto, haverão mais de uma versão de currículo, naturalmente.
+> Como o meu perfil profissional é multifacetado, obviamente possuo currículos — no plural! — cada um com as suas especificações destacadas, voltadas às áreas em que convergem; portanto, haverá mais de uma versão de currículo, naturalmente.
 
 ## Currículos
 

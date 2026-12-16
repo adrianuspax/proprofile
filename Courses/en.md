@@ -95,7 +95,7 @@
 - Applying best practices
 
 **Institution**: Alura Cursos Online<br>
-**Duration**: <br>
+**Duration**: 10h<br>
 **Issued**: Jun 25, 2023<br>
 **Credential ID**: `aa7a6dd4-7514-482f-84f5-c0dead0b6821`
 

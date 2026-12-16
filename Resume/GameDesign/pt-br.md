@@ -32,7 +32,7 @@ Foco em desenvolvimento Unity/C# para jogos 2D e 3D e aplicações interativas, 
 <a id="competencias-tecnicas"></a>
 ## COMPETÊNCIAS TÉCNICAS
 
-- **Programação e Unity:** Proficiência em C# e Programação Orientada a Objeto, conceitos SOLID e Design Patterns; User Interface e User Experience; Otimização com boas práticas em programação e configurações com o uso do Unity Profiling; Versionamento de código com Git e GitHub; Uso de Inteligências Artificiais com agentes e Command Line Interface.
+- **Programação e Unity:** Proficiência em C# e Programação Orientada a Objetos, conceitos SOLID e Design Patterns; User Interface e User Experience; Otimização com boas práticas em programação e configurações com o uso do Unity Profiler; Versionamento de código com Git e GitHub; Uso de Inteligências Artificiais com agentes e Command Line Interface.
 - **Arte e animação 3D:** Autodesk Maya para modelagem, tratamento de malhas, rig e animação; 3DCoat para texturização; Photoshop para tratamento de imagens.
 - **Design e áudio:** Sound Design com ferramentas de código aberto e proprietárias.
 - **Liderança técnica:** coordenação de equipe, revisão de código, decisões colaborativas de arquitetura, planejamento de desenvolvimento e gestão de projetos com documentação e logbook.
@@ -95,7 +95,7 @@ Universidade Federal do Pará | 2006 - 2009 | Três anos cursados, não concluí
 - [User Experience Design](../../certificates/User_Experience_Design.md)
 - [Design Thinking](../../certificates/Design_Thinking.md)
 
-> Para acessar a lista completa de credenciais de meus cursos complementares clique [aqui](../../Courses/pt-br.md).
+> Para acessar a lista completa de credenciais de meus cursos complementares, clique [aqui](../../Courses/pt-br.md).
 
 ## IDIOMAS
 

@@ -33,7 +33,7 @@ Experiência internacional na Coreia do Sul. Conhecimentos em C# e Unity complem
 ## COMPETÊNCIAS
 
 - **Suporte técnico:** Field Services, atendimento presencial e remoto; Diagnóstico, testes, resolução e escalonamento de chamados com profundo troubleshooting, atenção a processos, prazos, SLAs e indicadores de qualidade; Gestão de ativos de TI e controle de inventário; Vivência em ITIL.
-- **Ambientes e infraestrutura:** Windows, Linux, redes TCP/IP, Microsoft Exchange, aplicações empresariais, softwares e hardware; Active Directory, ITSM, Jira e Citrix; Implementação, consultas e monitoramento de SQL/MySQL servers, APIs, VPN, Zabbix e Grafana; Servidores, cloud computing e virtual machine com Microsoft Azure, AWS e Google Cloud; Suites de aplicativos com Microsoft Office 365, Open Office e Google Workspace; Metodologias em Kanban e Scrum.
+- **Ambientes e infraestrutura:** Windows, Linux, redes TCP/IP, Microsoft Exchange, aplicações empresariais, softwares e hardware; Active Directory, ITSM, Jira e Citrix; Implementação, consultas e monitoramento de SQL/MySQL servers, APIs, VPN, Zabbix e Grafana; Servidores, cloud computing e virtual machine com Microsoft Azure, AWS e Google Cloud; Suítes de aplicativos com Microsoft Office 365, OpenOffice e Google Workspace; Metodologias em Kanban e Scrum.
 - **Automação e desenvolvimento:** scripts em bash, cmd, PowerShell e Python; C#, versionamento de código com GitHub e boas práticas; Utilização de Inteligências Artificiais, agentes de IA e CLI.
 - **Relacionamento e capacitação:** Ótima capacidade analítica; Boa comunicação escrita e verbal com usuários, clientes e gestores; Capacidades instrutivas para elaborar e ministrar treinamentos.
 
@@ -45,7 +45,7 @@ Experiência internacional na Coreia do Sul. Conhecimentos em C# e Unity complem
 nov 2020 – out 2026 | Coreia do Sul
 
 - Programação da interface e da lógica do VAPOR em Unity/C#, incluindo funcionalidades, interações, UI/UX e versionamento de código de uma aplicação mobile em uso por clientes.
-- Otimização das aplicações no Unity e boas práticas em codificação em C# e versionamento de código, com foco em desempenho, organização, manutenabilidade e escalabilidade do projeto.
+- Otimização das aplicações no Unity e boas práticas em codificação em C# e versionamento de código, com foco em desempenho, organização, manutenibilidade e escalabilidade do projeto.
 - Coordenação da equipe Unity, com distribuição de tarefas, revisão de código e participação nas decisões de arquitetura e organização do código com documentação de processos e Logbook.
 - Planejamento e acompanhamento técnico com metodologias Kanban e/ou Scrum, contribuindo para definir funcionalidades, prioridades de tecnologias de software e hardware.
 - Implementação de UI/UX, conectando as necessidades do produto à lógica e interações do app.
@@ -60,24 +60,24 @@ nov 2020 – out 2026 | Coreia do Sul
 fev 2012 - nov 2020 | São Paulo, SP
 
 **Field Services** | jun 2016 - nov 2020
-- Prestação de suporte técnico a usuários e clientes internos e externos, com análise, diagnóstico, implementação e validação de soluções em redes, VPN, sistemas operacionais, aplicações corporativas, softwares e hardwares.
+- Prestação de suporte técnico a usuários e clientes internos e externos, com análise, diagnóstico, implementação e validação de soluções em redes, VPN, sistemas operacionais, aplicações corporativas, softwares e hardware.
 - Gestão e acompanhamento de incidentes, requisições e mudanças, com atenção a processos, prazos, SLAs e indicadores de qualidade.
 - Suporte a Microsoft 365, Google Workspace, Active Directory e Exchange. Criação e execução de scripts em cmd, bash e/ou PowerShell para automatizar tarefas.
 - Gestão de ativos de TI e controle de inventário, incluindo registro, organização e rastreabilidade dos equipamentos.
 
 **Técnico de Suporte I** | out 2014 - jun 2016
 - Responder pelo suporte técnico de primeiro nível, analisando os problemas apresentados, identificando a complexidade técnica, atuando na solução do problema apresentado em ambiente de TI com as solicitações que demandam ações de suporte em microinformática dos clientes a fim de entender e avaliar se as necessidades estão dentro do escopo de atendimento ou direcionar o chamado para o grupo de suporte específico, de acordo com os processos estabelecidos para cada cliente.
-- Uso de ferramentas como máquinas virtuais, ITSM, Citrix, Active Directory, cmd e powershell.
+- Uso de ferramentas como máquinas virtuais, ITSM, Citrix, Active Directory, CMD e PowerShell.
 
 **Analista de retorno técnico nível 2** | fev 2012 - out 2014
 - Desenvolvimento de simuladores publicados em intranet para o auxílio na prestação de serviços dos funcionários para os clientes do provedor UOL.
 - Aplicação de treinamentos e capacitação para os mesmos funcionários.
-- Prestação de suporte aos assinantes do provedor UOL, contatando-os e auxiliando-os nas resoluções de problemas relacionados aos produtos oferecidos por tal como antivírus, softwares para backups, cursos online, webmail e revelação digital além, de auxílios em configurações de modems Banda Larga, Dial-up e smartphones/tablets, navegadores e gerenciadores de e-mails.
-- Tratamento de Workflows e Followups.
+- Prestação de suporte aos assinantes do provedor UOL, contatando-os e auxiliando-os nas resoluções de problemas relacionados aos produtos oferecidos, tais como antivírus, softwares para backups, cursos online, webmail e revelação digital, além de auxílio em configurações de modems Banda Larga, Dial-up e smartphones/tablets, navegadores e gerenciadores de e-mails.
+- Tratamento de Workflows e Follow-ups.
 
 ### Tellus LA
 **Analista de Suporte Nível 2** | mar 2011 - mar 2012
-- Suporte técnico auxiliando os assinantes de produtos e serviços do provedor UOL incluindo suíte de proteções para SO de computadores e aparelhos mobiles, backup, webmail, navegação na web, sistema VoIP e configurações de modems Banda Larga ou Dial-Up.
+- Suporte técnico auxiliando os assinantes de produtos e serviços do provedor UOL incluindo suíte de proteções para SO de computadores e aparelhos mobile, backup, webmail, navegação na web, sistema VoIP e configurações de modems Banda Larga ou Dial-Up.
 
 ### Atento Brasil
 **Teleoperador** | abr 2010 - ago 2010  
@@ -101,7 +101,7 @@ Universidade Federal do Pará | 2006 - 2009 | Três anos cursados, não concluí
 - [ITSM (TSC), Citrix, segurança da informação, redes, servidores e processos de auditoria](../../certificates/Geracao_TI.md)
 - [Manutenção de Hardware](../../certificates/Montagem_e_Manutencao_de_Computadores.md)
 
-> Para acessar a lista completa de credenciais de meus cursos complementares clique [aqui](../../Courses/pt-br.md).
+> Para acessar a lista completa de credenciais de meus cursos complementares, clique [aqui](../../Courses/pt-br.md).
 
 ## IDIOMAS
 

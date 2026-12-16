@@ -21,7 +21,7 @@
 - [Python para Ciência de Dados: Formação Básica](#python-ciencia-dados)
 - [Reconhecimento de Faces e de Objeto com Python e Dlib](#reconhecimento-faces-dlib)
 - [Detecção de Objetos com YOLO, Darknet, OpenCV e Python](#deteccao-objetos-yolo)
-- [Rastreamentos de Objetos com Python e OpenCV](#rastreamento-objetos-opencv)
+- [Rastreamento de Objetos com Python e OpenCV](#rastreamento-objetos-opencv)
 - [Fundamentos de Comunicação](#fundamentos-comunicacao)
 - [Fundamentos de Gestão de Projetos](#fundamentos-gestao-projetos)
 - [HTML: Formação Básica](#html-formacao-basica)
@@ -95,7 +95,7 @@
 - Realizando boas práticas
 
 **Instituição**: Alura Cursos Online<br>
-**Carga Horária**: <br>
+**Carga Horária**: 10h<br>
 **Emissão**: 25 de jun. de 2023<br>
 **Código da credencial**: `aa7a6dd4-7514-482f-84f5-c0dead0b6821`
 
@@ -139,7 +139,7 @@
 - Lendo arquivos de texto
 - Mais FileStream e leitor StreamReader
 - Fazendo parse e StreamWriter
-- O Flush e arquivos binarios
+- O Flush e arquivos binários
 - Streams da Console
 
 **Instituição**: Alura Cursos Online<br>
@@ -158,7 +158,7 @@
 <a id="pt8"></a>
 ### C# parte 8: List, lambda, linq
 
-- ListT e métodos de extensão
+- `List<T>` e métodos de extensão
 - Método de extensão genérico
 - Usando VAR e método Sort
 - IComparable e IComparer
@@ -227,7 +227,7 @@
 
 - Projeto de biblioteca
 - Modificadores de acesso em bibliotecas
-- Referencia de DLL
+- Referência de DLL
 - Documentando
 - NuGet
 
@@ -384,7 +384,7 @@
 </div>
 
 <a id="rastreamento-objetos-opencv"></a>
-## Rastreamentos de Objetos com Python e OpenCV
+## Rastreamento de Objetos com Python e OpenCV
 
 **Instituição**: Udemy<br>
 **Carga Horária**: 5h<br>
@@ -613,7 +613,7 @@
 - Redes
 - Servidores
 - Citrix
-- Lotus Note
+- Lotus Notes
 - Outlook
 - Intranet - Mogit
 - Linux
@@ -665,7 +665,7 @@
 
 **Instituição**: Centro Nacional de Informática<br>
 **Carga Horária**: 80h<br>
-**Emissão**: 20 de dez. 2003<br>
+**Emissão**: 20 de dez. de 2003<br>
 
 <div style="display: flex; justify-content: space-between;" markdown="1">
 

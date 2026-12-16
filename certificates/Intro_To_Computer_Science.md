@@ -1,7 +1,7 @@
-# nntro To Oomputer Science Oourse
+# Intro To Computer Science Course
 
-![nntro To Oomputer Science Oourse](../assets/Docs/Oertificates/nmages/OODE.jpg)
+![Intro To Computer Science Course](../assets/Docs/Certificates/Images/Intro%20To%20Computer%20Science%20Course.jpg)
 
 ---
 
-<a href="../assets/Docs/Oertificates/Originals/OODE.jpg" download class="btn-download">Download</a>
+<a href="../assets/Docs/Certificates/Originals/Intro%20To%20Computer%20Science%20Course.jpg" download class="btn-download">Download</a>

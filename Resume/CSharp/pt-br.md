@@ -46,7 +46,7 @@ Portanto, busco uma oportunidade que me permita ingressar e evoluir nessa área,
 nov 2020 – out 2026 | Coreia do Sul
 
 - Programação da interface e da lógica do VAPOR em Unity/C#, incluindo funcionalidades, interações e UI/UX de uma aplicação mobile em uso por clientes.
-- Otimização das aplicações no Unity e boas práticas em codificação em C# e versionamento de código, com foco em desempenho, organização, manutenabilidade e escalabilidade do projeto.
+- Otimização das aplicações no Unity e boas práticas em codificação em C# e versionamento de código, com foco em desempenho, organização, manutenibilidade e escalabilidade do projeto.
 - Coordenação da equipe Unity, com distribuição de tarefas, revisão de código e participação nas decisões de arquitetura e organização do código com documentação de processos e Logbook. Planejamento técnico e acompanhamento, contribuindo para definir funcionalidades, prioridades de tecnologias de software e hardware.
 - Implementação de UI/UX, conectando as necessidades do produto à lógica e interações do app.
 - Implementação e acompanhamento de monitoramento lançando mão de ferramentas, sistemas e cloud computing, Zabbix, Grafana, Docker, Servidores Linux, Microsoft Azure, AWS e Google Cloud, Virtual Machine e VPN corporativa.
@@ -98,12 +98,12 @@ Universidade Federal do Pará | 2006 - 2009 | Três anos cursados, não concluí
 - [Python para Ciência de Dados: Formação Básica](../../certificates/Python_para_Ciencia_de_Dados.md)
 - [JavaScript: Formação Básica](../../certificates/JavaScript_Formacao_Basica.md)
 
-> Para acessar a lista completa de credenciais de meus cursos complementares clique [aqui](../../Courses/pt-br.md).
+> Para acessar a lista completa de credenciais de meus cursos complementares, clique [aqui](../../Courses/pt-br.md).
 
 ## IDIOMAS
 
 - Inglês intermediário: leitura técnica, escrita e comunicação
-- Espanhol básico.
+- Espanhol básico
 
 ## DISPONIBILIDADE
 
