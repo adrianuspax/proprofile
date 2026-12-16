@@ -28,9 +28,7 @@ LinkedIn: [adrianospaz](https://www.linkedin.com/in/adrianospaz) | GitHub: [adri
 
 I am a C# developer with more than five years of professional Unity experience, working on mobile applications used by clients, interface and feature development, optimization, code review, and technical organization.
 
-I seek to apply this foundation in C#, best practices, and problem-solving to back-end development and corporate applications in .NET, while also developing front-end skills as needed. My approximately ten-year career in IT Support and at a South Korean startup has strengthened my communication, collaboration, adaptability, and teamwork. I want to contribute with quality and deepen my knowledge of APIs, databases, architecture, cloud computing, testing, and production environments.
-
-Therefore, I seek an opportunity to enter and grow in this field, contributing from the outset with development experience. I am committed to deepening my knowledge of APIs, databases, software architecture, testing, and production environments.
+I seek to apply this foundation in C#, best practices, and problem-solving to back-end development and corporate applications in .NET, while also developing front-end skills as needed. My approximately ten-year career in IT Support and at a South Korean startup has strengthened my communication, collaboration, adaptability, and teamwork — I aim to contribute with quality from the outset while deepening my knowledge of APIs, databases, software architecture, cloud computing, testing, and production environments.
 
 ## SKILLS
 

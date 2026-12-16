@@ -43,7 +43,7 @@ Foco em desenvolvimento Unity/C# para jogos 2D e 3D e aplicações interativas, 
 
 ### Expers INC
 **C# / Unity Software Developer — Technical Lead**  
-nov 2020 - atual | Coreia do Sul
+nov 2020 – out 2026 | Coreia do Sul
 
 - Programação da interface e da lógica do VAPOR em Unity/C#, incluindo funcionalidades, interações e fluxos de navegação de uma aplicação mobile em uso por clientes.
 - Otimização de aplicações no Unity e aplicação de boas práticas de programação em C#, com foco em desempenho, organização, manutenção e escalabilidade do código.

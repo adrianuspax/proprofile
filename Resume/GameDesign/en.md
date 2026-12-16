@@ -41,7 +41,7 @@ Focused on Unity/C# development for 2D and 3D games and interactive applications
 
 ### Expers INC
 **C# / Unity Software Developer — Technical Lead**  
-Nov 2020 - Present | South Korea
+Nov 2020 – Oct 2026 | South Korea
 
 - Developed VAPOR's interface and logic in Unity/C#, including features, interactions, and navigation flows for a mobile application used by clients.
 - Optimized Unity applications and applied C# programming best practices, with a focus on performance, code organization, maintainability, and scalability.

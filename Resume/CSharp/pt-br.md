@@ -28,9 +28,7 @@ LinkedIn: [adrianospaz](https://www.linkedin.com/in/adrianospaz) | GitHub: [adri
 
 Sou desenvolvedor C# com mais de cinco anos de experiência profissional em Unity, atuando em aplicações mobile utilizadas por clientes, programação de interfaces e funcionalidades, otimização, revisão de código e organização técnica.
 
-Busco direcionar essa base em C#, boas práticas e resolução de problemas para desenvolvimento backend e aplicações corporativas em .NET, evoluindo também em frontend quando necessário. Minha trajetória de cerca de dez anos em Suporte de TI e em uma startup sul-coreana fortaleceu comunicação, colaboração, adaptação e trabalho em equipe. Quero contribuir com qualidade e aprofundar meus conhecimentos em APIs, bancos de dados, arquitetura, cloud computing, testes e ambientes de produção.
-
-Portanto, busco uma oportunidade que me permita ingressar e evoluir nessa área, contribuindo desde o início com experiência em desenvolvimento. Estou comprometido em aprofundar meus conhecimentos em APIs, bancos de dados, arquitetura de software, testes e ambientes de produção.
+Busco direcionar essa base em C#, boas práticas e resolução de problemas para desenvolvimento backend e aplicações corporativas em .NET, evoluindo também em frontend quando necessário. Minha trajetória de cerca de dez anos em Suporte de TI e em uma startup sul-coreana fortaleceu minha comunicação, colaboração, adaptação e trabalho em equipe — quero contribuir com qualidade desde o início e aprofundar meus conhecimentos em APIs, bancos de dados, arquitetura de software, cloud computing, testes e ambientes de produção.
 
 <a id="competencias"></a>
 ## COMPETÊNCIAS
@@ -51,7 +49,7 @@ nov 2020 – out 2026 | Coreia do Sul
 - Implementação de UI/UX, conectando as necessidades do produto à lógica e interações do app.
 - Implementação e acompanhamento de monitoramento lançando mão de ferramentas, sistemas e cloud computing, Zabbix, Grafana, Docker, Servidores Linux, Microsoft Azure, AWS e Google Cloud, Virtual Machine e VPN corporativa.
 - Implementação e consultas SQL/MySQL Server e APIs em backend com Django, Flutter e React.
-- Uso de IA na documentação, codificação, design, UI/UX e otimização de performance: ChatGPT e Codex, Gemini e Antigravity, Claude e GitHub Copilot.
+- Uso de IA na documentação, codificação, design, UI/UX e otimização de performance: ChatGPT e Codex, Gemini e Antigravity, Claude e Claude Code, e GitHub Copilot.
 
 **Projeto em produção:** VAPOR, aplicativo de avaliação física e acompanhamento de exercícios.  
 [vapor.fit](https://vapor.fit/?lang=pt)

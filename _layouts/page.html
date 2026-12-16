@@ -3,9 +3,13 @@ layout: base
 ---
 <article class="post">
   {%- unless page.url == "/" or page.url == "/index.html" -%}
-  <nav class="back-nav" style="margin-bottom: 1.5rem;">
+  <nav class="back-nav" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
     {%- if page.url contains "pt-br" -%}
       <a href="{{ '/' | relative_url }}" onclick="if (history.length > 1) { history.back(); return false; }">← Voltar</a>
+      <a href="{{ page.url | replace: 'pt-br', 'en' | relative_url }}">English</a>
+    {%- elsif page.url contains "/en." -%}
+      <a href="{{ '/' | relative_url }}" onclick="if (history.length > 1) { history.back(); return false; }">← Back</a>
+      <a href="{{ page.url | replace: '/en.', '/pt-br.' | relative_url }}">Português Brasileiro</a>
     {%- else -%}
       <a href="{{ '/' | relative_url }}" onclick="if (history.length > 1) { history.back(); return false; }">← Back</a>
     {%- endif -%}
