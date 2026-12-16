@@ -25,9 +25,7 @@ LinkedIn: [adrianospaz](https://www.linkedin.com/in/adrianospaz) | GitHub: [adri
 
 ## PERFIL PROFISSIONAL
 
-Desenvolvedor Unity/C# com mais de cinco anos de experiência profissional em startup sul-coreana e formação em Design de Games e Mídia Digital. Responsável pela interface e pela lógica do VAPOR, aplicativo mobile publicado e utilizado por clientes. Vasta experiência em otimização no Unity e boas práticas de programação. Atuação em liderança técnica e produção de conteúdo visual e sonoro, incluindo modelagem, rig, animação, texturização e UI/UX. Vivência de sete anos na Coreia do Sul.
-
-Foco em desenvolvimento Unity/C# para jogos 2D e 3D e aplicações interativas, com interesse em projetos mobile, Web, PC e consoles, incluindo realidade aumentada e virtual.
+Desenvolvedor Unity/C# com mais de cinco anos de experiência profissional em startup sul-coreana e formação em Game Design e Digital Media. Responsável pela interface e pela lógica do VAPOR, aplicativo mobile publicado e utilizado por clientes incluindo realidade aumentada e virtual. Vasta experiência em otimização no Unity e boas práticas de programação. Atuação em liderança técnica e produção de conteúdo visual e sonoro, incluindo modelagem, rig, animação, texturização e UI/UX.
 
 <a id="competencias-tecnicas"></a>
 ## COMPETÊNCIAS TÉCNICAS
